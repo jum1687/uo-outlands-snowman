@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>版本更新 · Beta 客户端测试补丁（动作队列 / 拾取 / 背包） | UO Outlands 中文资料库</title>
+<link rel="stylesheet" href="style.css?v=20260913_1">
+<link rel="stylesheet" href="../assets/theme.css">
+<script src="../assets/theme.js"></script>
+<style>
+.mw-content img{ display:block; max-width:100%; height:auto; margin:14px auto; border:1px solid #d8dde5; border-radius:6px; background:#fff; }
+.mw-content video{ display:block; width:100%; max-width:720px; height:auto; margin:16px auto; border:1px solid #d8dde5; border-radius:6px; background:#000; }
+figure.media{ margin:16px 0; }
+figure.media figcaption{ font-size:0.82em; color:#7a7f87; margin:4px 0 16px; text-align:left; }
+figure.media.small img{ margin-left:0; }
+.chg{ color:#c96f0f; }
+.warn{ color:#c0392b; font-weight:600; }
+.note-green{ color:#2f8f4e; font-weight:600; }
+blockquote.head-note{ background:#f8f9fa; border-left:4px solid #36c; margin:14px 0; padding:10px 14px; }
+blockquote.head-note p{ margin:6px 0; }
+ul.tight li{ margin:4px 0; }
+</style>
+</head>
+<body class="side-nav-page">
+<nav class="site-nav">
+  <span class="nav-brand">UO Outlands 中文资料库</span>
+  <a href="../index.html">首页</a>
+  <a href="../patch/index.html">版本更新</a>
+  <a href="../skills/index.html">技能详解</a>
+  <a href="../elements/index.html">元素精通</a>
+  <a href="../mastery/index.html">精通链</a>
+  <a href="../commands/index.html">命令大全</a>
+  <a href="../modifiers.html">装备属性</a>
+  <a href="../poison.html">用毒 Poison</a>
+  <a href="../treasure-maps.html">藏宝图与资源图</a>
+  <a href="../razor/index.html">Razor 脚本</a>
+  <div class="nav-dropdown">
+    <a href="../codex/index.html">宝典图鉴</a>
+    <div class="nav-menu">
+      <a href="../codex/arcane.html">奥术 <span class="en">Arcane</span></a>
+      <a href="../codex/archery.html">弓箭 <span class="en">Archery</span></a>
+      <a href="../codex/dual-wielding.html">双持 <span class="en">Dual Wielding</span></a>
+      <a href="../codex/fencing.html">细剑 <span class="en">Fencing</span></a>
+      <a href="../codex/fishing.html">钓鱼 <span class="en">Fishing</span></a>
+      <a href="../codex/macing.html">锤类 <span class="en">Macing</span></a>
+      <a href="../codex/swords.html">剑术 <span class="en">Swords</span></a>
+      <a href="../codex/throwing.html">投掷 <span class="en">Throwing</span></a>
+      <a href="../codex/wrestling.html">徒手 <span class="en">Wrestling</span></a>
+      <a href="../codex/parrying.html">格挡 <span class="en">Parrying</span></a>
+      <a href="../codex/trap.html">陷阱 <span class="en">Trap</span></a>
+      <a href="../codex/healers_codex.html">治疗 <span class="en">Healers</span></a>
+      <a href="../codex/bard_codex.html">音乐 <span class="en">Bard</span></a>
+      <a href="../codex/thieves_codex.html">盗贼 <span class="en">Thieves</span></a>
+      <a href="../codex/potion_codex.html">药剂 <span class="en">Potion</span></a>
+      <a href="../codex/wizard_grimoire.html">法师 <span class="en">Wizard</span></a>
+      <a href="../codex/summoner_tome.html">召唤 <span class="en">Summoner</span></a>
+    </div>
+  </div>
+  <div class="nav-dropdown">
+    <a href="../pets/index.html">宠物图鉴</a>
+    <div class="nav-menu">
+      <a href="../pets/index.html">可驯服宠物</a>
+      <a href="../pets/follower-abilities.html">宠物技能大全</a>
+      <a href="../pets/team-builder.html">智能配宠向导</a>
+    </div>
+  </div>
+  <div class="nav-dropdown">
+    <a href="../ships.html">船舰系统</a>
+    <div class="nav-menu">
+      <a href="../ships.html">船舰系统总页</a>
+      <a href="../ships-newbie.html">新手第一条船</a>
+    </div>
+  </div>
+</nav>
+<nav class="breadcrumb"><a href="../index.html">资料库首页</a> &#8250; <a href="index.html">版本更新</a> &#8250; <span>Beta 客户端测试补丁</span></nav>
+<div class="source-link">官方原文：<a href="https://forums.uooutlands.com/index.php?threads/beta-client-test-patch-for-action-queue-looting-and-inventory.6276/" target="_blank" rel="noopener">forums.uooutlands.com · BETA CLIENT Test patch for Action Queue, Looting and Inventory</a></div>
+<div class="mw-body">
+  <h1 class="mw-page-title-main">Beta 客户端测试补丁：动作队列、拾取与背包 <span class="cnsub">BETA CLIENT Test Patch for Action Queue, Looting and Inventory</span></h1>
+  <div class="mw-content">
+<blockquote class="head-note">
+<p><span class="note-green">请将反馈发送到 Discord 的 #beta-client-feedback 频道！</span></p>
+<p><span class="chg">补丁说明已更新，本轮新增改动均以橙色标出！</span></p>
+</blockquote>
+<p>译自官方论坛测试补丁帖（2026-07-09 发布，最后更新 2026-12-03）。本页为客户端（ClassicUO / Outlands 客户端）层面的测试改动，涉及动作队列、网格拾取、窥探、偷窃目标与目标选择；数值与开关状态以游戏内与官方 Discord 公告为准。</p>
+<hr />
+<div class="toc"><span class="toctitle">本页目录</span><ul>
+<li><a href="#action-queue">一、动作队列 Action Queue</a></li>
+<li><a href="#grid-loot">二、网格拾取面板 Grid Loot Gump</a><ul>
+<li><a href="#loot-all">全部拾取按钮 Loot All Button</a></li>
+<li><a href="#loot-own-corpse">用网格拾取拾回自己的尸体 Looting Own Corpse</a></li>
+<li><a href="#open-corpse">开尸按钮 Open Corpse Button</a></li>
+</ul>
+</li>
+<li><a href="#snooping">三、窥探 Snooping</a></li>
+<li><a href="#stealing">四、偷窃与盗贼目标 Stealing &amp; Thief's Target</a><ul>
+<li><a href="#thief-target">盗贼目标 Thief's Target</a></li>
+</ul>
+</li>
+<li><a href="#counters">五、计数器与背包 Counters &amp; Inventory</a></li>
+<li><a href="#targeting">六、目标选择 Targeting</a></li>
+</ul></div>
+
+<h2 id="action-queue">一、动作队列 Action Queue</h2>
+<p>动作队列（Action Queue）已统一并重制。Razor 与客户端现在共用同一套通道来处理「抬起／放下（lift / drop）」与「双击（double click）」动作，由此带来以下影响：</p>
+<ul class="tight">
+<li>Razor 与客户端动作之间的延迟冲突不再存在。</li>
+<li>由 Razor 执行的任何抬起动作，都会像在客户端手动操作一样，显示手中所持物品的预览。</li>
+<li>Razor 的动作队列选项已被禁用；相关设置现在位于客户端的「常规 General」分区。</li>
+</ul>
+<hr />
+
+<h2 id="grid-loot">二、网格拾取面板 Grid Loot Gump</h2>
+
+<h3 id="loot-all">全部拾取按钮 Loot All Button</h3>
+<p class="warn">怪物尸体上的「全部拾取」按钮不属于本次补丁！此前造成的混淆，我们致歉。</p>
+
+<h3 id="loot-own-corpse">用网格拾取拾回自己的尸体 Looting Own Corpse via Grid Loot</h3>
+<p>启用以下选项后，客户端会记住你死亡那一刻背包内所有物品的位置，以及你当时身上所穿的装备。</p>
+<ul class="tight">
+<li>尸体战利品的网格拾取面板（Grid Loot Gump）现在含有「全部拾取 Loot All」按钮，会把尸体上的所有物品加入队列，依次拾取到你指定的拾取袋（grab bag）。</li>
+<li>以此方式排入队列的物品，其周围会显示旋转动画。</li>
+<li>点击已排队列的物品，会将其移出队列。</li>
+<li>只要有物品处于拾取队列中，「全部拾取」按钮就会变成「取消拾取 Cancel Loot」按钮，把尸体内的所有物品从队列中移除。</li>
+<li>使用「全部拾取」按钮拾取物品，会附加少量额外延迟。</li>
+<li>拾回的物品会被放回其所被记住的位置。</li>
+<li>会尝试自动穿回原本的装备（若该装备层已被其他物品占用，则不穿戴）。</li>
+</ul>
+<figure class="media">
+  <video controls preload="metadata" playsinline>
+    <source src="../data/images/patch/betaclient2026/01-loot-all.mp4" type="video/mp4" />
+    你的浏览器不支持内嵌视频，可<a href="../data/images/patch/betaclient2026/01-loot-all.mp4">直接下载观看</a>。
+  </video>
+  <figcaption>官方演示视频：网格拾取「全部拾取」逐件排队、旋转动画与取消拾取。</figcaption>
+</figure>
+
+<h3 id="open-corpse">开尸按钮 Open Corpse Button</h3>
+<p>新增「开尸 Open Corpse」按钮：即使你开启了「仅网格拾取 Grid Loot only」选项，也可以从网格拾取面板把尸体容器作为普通容器打开。</p>
+<figure class="media small">
+  <img alt="网格拾取面板上新增的开尸按钮" src="../data/images/patch/betaclient2026/02-open-corpse.png" width="203" height="138" />
+  <figcaption>网格拾取面板右下角新增的「开尸 Open Corpse」按钮。</figcaption>
+</figure>
+<hr />
+
+<h2 id="snooping">三、窥探 Snooping</h2>
+<ul class="tight">
+<li>从现在起，当你的<strong>窥探 Snooping</strong> 技能至少 <strong>50</strong> 点、且启用以下选项时，打开他人的背包即可在<strong>视觉上</strong>翻检对方的物品。</li>
+<li>以此方式翻检，<strong>只会为进行窥探的玩家在视觉上移动物品</strong>，<strong>不会影响物品的实际位置</strong>。</li>
+<li>重新打开该容器，物品位置会重置回原始位置。</li>
+</ul>
+<figure class="media small">
+  <img alt="他人物品在视觉上被翻检的效果" src="../data/images/patch/betaclient2026/03-snooping.png" width="873" height="543" />
+  <figcaption>对应开关位于「选项 ⇒ 常规 General ⇒ 杂项 Miscellaneous」：<code>Enable moving items in player inventories when snooping</code>（开启后，窥探时可移动玩家背包内物品的显示位置）。</figcaption>
+</figure>
+<figure class="media">
+  <video controls preload="metadata" playsinline>
+    <source src="../data/images/patch/betaclient2026/04-snooping.mp4" type="video/mp4" />
+    你的浏览器不支持内嵌视频，可<a href="../data/images/patch/betaclient2026/04-snooping.mp4">直接下载观看</a>。
+  </video>
+  <figcaption>官方演示视频：窥探翻检后的重置效果。</figcaption>
+</figure>
+<hr />
+
+<h2 id="stealing">四、偷窃与盗贼目标 Stealing &amp; Thief's Target</h2>
+
+<h3 id="thief-target">盗贼目标 Thief's Target</h3>
+<ul class="tight">
+<li class="chg">偷窃（Stealing）技能的目标光标，现在只能通过<strong>手动点击</strong>或使用<strong>盗贼目标 Thief's Target</strong> 来执行。</li>
+<li class="chg"><strong>盗贼目标</strong>是一种只存在于客户端中的特殊「最后目标（last target）」变量。</li>
+<li class="chg">任何时候只能拥有<strong>一个</strong>盗贼目标。</li>
+<li class="chg">只能将<strong>位于其他玩家背包内</strong>的物品设为盗贼目标。</li>
+<li class="chg">不能把玩家<strong>身上穿戴或手持</strong>的任何物品设为盗贼目标。</li>
+<li class="chg">不能把<strong>非玩家 NPC</strong> 身上的任何物品设为盗贼目标。</li>
+<li class="chg">设定盗贼目标后，它会在 <strong>60 秒</strong>后过期。</li>
+<li class="chg">新增了一种<strong>冷却类型（cooldown type）</strong>，用于追踪盗贼目标的过期时间。</li>
+</ul>
+<figure class="media small">
+  <img alt="冷却设置中的盗贼目标冷却类型" src="../data/images/patch/betaclient2026/05-thief-target-cooldown.png" width="366" height="143" />
+  <figcaption>冷却条设置中新增的冷却类型：<code>Thief's Target</code>。</figcaption>
+</figure>
+<ul class="tight">
+<li class="chg">盗贼目标可通过<strong>新增的客户端宏（macro）</strong>来设定。</li>
+</ul>
+<figure class="media small">
+  <img alt="宏动作下拉列表中的 SetThievesTarget" src="../data/images/patch/betaclient2026/06-thief-target-macro.png" width="403" height="168" />
+  <figcaption>宏动作下拉列表中新增的 <code>SetThievesTarget</code>（设定盗贼目标）。</figcaption>
+</figure>
+<ul class="tight">
+<li class="chg">你只能使用<strong>偷窃目标</strong>（即偷窃技能给出的目标光标）去指向盗贼目标。</li>
+<li class="chg">可以用「<strong>偷窃盗贼目标 Steal Thieves Target</strong>」客户端宏。</li>
+</ul>
+<figure class="media small">
+  <img alt="宏动作下拉列表中的 StealThievesTarget" src="../data/images/patch/betaclient2026/07-thief-target-macro-use.png" width="407" height="198" />
+  <figcaption>宏动作下拉列表中新增的 <code>StealThievesTarget</code>（对盗贼目标执行偷窃）。</figcaption>
+</figure>
+<ul class="tight">
+<li class="chg">或者：用偷窃目标<strong>点击自己</strong>，即可自动指向盗贼目标。</li>
+<li class="chg"><strong>不能</strong>用 Razor 设定盗贼目标。</li>
+<li class="chg"><strong>可以</strong>用 Razor 的「目标自己（target self）」配合偷窃目标，来触发盗贼目标。</li>
+</ul>
+<p class="chg">由于上述改动，常规的「最后目标 last target」处理已与偷窃目标处理<strong>完全解耦</strong>。</p>
+<hr />
+
+<h2 id="counters">五、计数器与背包 Counters &amp; Inventory</h2>
+<ul class="tight">
+<li>计数器现在应能<strong>随时</strong>显示正确的背包物品数量：无论是玩家背包中已穿戴的容器，还是<strong>嵌套容器</strong>，即使该容器从未被手动打开过。这应修复了「小袋 bug（satchel bug）」。</li>
+<li class="chg">针对「小袋 bug」的<strong>更多修复</strong>（如仍发现异常，请反馈测试结果）。</li>
+<li>移除了 Razor 的「自动搜索容器 auto search containers」选项，因其已过时。</li>
+</ul>
+<hr />
+
+<h2 id="targeting">六、目标选择 Targeting</h2>
+<ul class="tight">
+<li class="chg">修复了客户端「最后目标」宏的问题：此前即使上一次瞄准的是生物，像爆炸药水这类目标仍会以<strong>地面</strong>为目标。现在若上次瞄准的是生物，则应记住该<strong>生物</strong>，而非其先前所处的地面位置。</li>
+</ul>
+<p class="chg"><strong>目标选择还获得若干更新：</strong></p>
+<ul class="tight">
+<li class="chg">每一项选项都需在「<code>选项 Options</code> ⇒ <code>常规 General</code> ⇒ <code>目标选择 Targeting</code>」中开启。</li>
+<li class="chg">力场法术（Field spells）现在可以在目标光标上<strong>预览大致的力场摆位</strong>（但不会预览某格是否会被阻挡）。</li>
+<li class="chg">范围法术（AoE）现在可以按法术的意图颜色，用「战斗-法术 Combat-Spells ⇒ 意图色相 Intention Hues」中配置的颜色<strong>预览其影响区域</strong>。</li>
+<li class="chg">有限制距离的目标，现在会以<strong>圆环</strong>形式在玩家周围显示其射程。</li>
+<li class="chg">有限制距离的目标，若光标指向<strong>超出射程</strong>的地块，将<strong>不会执行</strong>。</li>
+<li class="chg">需要视线的目标，若光标指向会导致「目标不可见」的地面位置（以前会因此丢失目标），现在将<strong>不会执行</strong>。</li>
+</ul>
+<figure class="media small">
+  <img alt="选项-常规-目标选择中的五个开关" src="../data/images/patch/betaclient2026/08-targeting-options.png" width="585" height="183" />
+  <figcaption>「选项 ⇒ 常规 ⇒ 目标选择」下的开关：范围效果预览、力场法术预览、射程边界指示、视线外阻止执行、鼠标目标光环。</figcaption>
+</figure>
+<figure class="media">
+  <video controls preload="metadata" playsinline>
+    <source src="../data/images/patch/betaclient2026/09-targeting.mp4" type="video/mp4" />
+    你的浏览器不支持内嵌视频，可<a href="../data/images/patch/betaclient2026/09-targeting.mp4">直接下载观看</a>。
+  </video>
+  <figcaption>官方演示视频：力场预览、范围预览、射程圆环与视线阻挡。</figcaption>
+</figure>
+  </div>
+  <p class="backlink"><a href="index.html">&#8592; 返回版本更新索引</a></p>
+</div>
+<footer>
+  <div>收集整理：Snowman Liang ｜ 如发现错误请联系整理者：QQ16873486 ｜ 更新日期：2026年12月4日</div>
+</footer>
+<audio id="bgm" loop preload="auto" src="../assets/music/buccaneers-den.mp3"></audio>
+<div class="bgm-ctrl" id="bgmCtrl">
+  <button class="bgm-toggle" id="bgmToggle" aria-label="播放/暂停背景音乐" title="播放/暂停：Buccaneer's Den">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <button class="bgm-mute" id="bgmMute" aria-label="静音/取消静音" title="静音">
+    <svg class="icon-sound" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16 8a4 4 0 010 8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18.5 5.5a8 8 0 010 13" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <svg class="icon-muted" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16 9l5 5M21 9l-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </button>
+  <input type="range" class="bgm-vol" id="bgmVol" min="0" max="1" step="0.01" value="0.5" aria-label="音量">
+</div>
+<script>
+(function(){
+  var KEY_P='uo_bgm_playing', KEY_M='uo_bgm_muted', KEY_V='uo_bgm_vol', KEY_T='uo_bgm_time';
+  var bgm=document.getElementById('bgm');
+  var toggle=document.getElementById('bgmToggle');
+  var mute=document.getElementById('bgmMute');
+  var vol=document.getElementById('bgmVol');
+  var playing=false;
+  function setPlaying(p){playing=p;toggle.classList.toggle('playing',p);}
+  var v=parseFloat(localStorage.getItem(KEY_V)); if(isNaN(v))v=0.5;
+  bgm.volume=v; vol.value=v;
+  var muted=localStorage.getItem(KEY_M)==='1';
+  bgm.muted=muted; mute.classList.toggle('muted',muted);
+  var intendPlay=localStorage.getItem(KEY_P)==='1';
+  function saveTime(){ try{localStorage.setItem(KEY_T,String(bgm.currentTime||0));}catch(e){} }
+  bgm.addEventListener('timeupdate',saveTime);
+  window.addEventListener('pagehide',saveTime);
+  function startFrom(t){
+    if(t>0 && isFinite(t)){ try{bgm.currentTime=t;}catch(e){} }
+    bgm.play().then(function(){setPlaying(true);}).catch(function(){});
+  }
+  if(intendPlay){
+    var t=parseFloat(localStorage.getItem(KEY_T))||0;
+    if(bgm.readyState>=1){ startFrom(t); }
+    else { bgm.addEventListener('loadedmetadata',function(){startFrom(t);},{once:true}); }
+  }
+  toggle.addEventListener('click',function(){
+    if(playing){bgm.pause();localStorage.setItem(KEY_P,'0');setPlaying(false);}
+    else{bgm.play().then(function(){localStorage.setItem(KEY_P,'1');setPlaying(true);}).catch(function(){});}
+  });
+  bgm.addEventListener('play',function(){setPlaying(true);localStorage.setItem(KEY_P,'1');});
+  mute.addEventListener('click',function(){
+    bgm.muted=!bgm.muted;
+    mute.classList.toggle('muted',bgm.muted);
+    localStorage.setItem(KEY_M,bgm.muted?'1':'0');
+  });
+  vol.addEventListener('input',function(){
+    var val=parseFloat(vol.value);
+    bgm.volume=val;
+    localStorage.setItem(KEY_V,String(val));
+    if(val>0 && bgm.muted){bgm.muted=false;mute.classList.remove('muted');localStorage.setItem(KEY_M,'0');}
+  });
+})();
+</script>
+</body>
+</html>
