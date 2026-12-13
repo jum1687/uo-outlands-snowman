@@ -8,15 +8,19 @@
 <link rel="stylesheet" href="assets/theme.css">
 <script src="assets/theme.js"></script>
 <style>
-.changelog-list{list-style:none;padding:0;margin:1em 0;}
-.changelog-list > li{margin:0 0 1.4em;padding-left:0;}
-.cl-date{font-size:13px;color:var(--muted);letter-spacing:.5px;margin-bottom:10px;font-weight:700;}
-.cl-card{border:1px solid #eaecf0;border-radius:10px;padding:14px 18px;background:#fff;}
-html[data-theme="dark"] .cl-card{border-color:#3a414b;background:#242932;}
-.cl-card h3{margin:0 0 6px;font-size:15.5px;color:var(--link);}
-.cl-card p{margin:4px 0;font-size:13.5px;line-height:1.7;}
-.cl-card .tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:10px;background:#eef3fb;color:#3a6ea5;margin-right:6px;}
-html[data-theme="dark"] .cl-card .tag{background:#2b3a4d;color:#8fb8e0;}
+.changelog-list{list-style:none;padding:0;margin:2px 0 18px;}
+.cl-date{font-size:13px;color:var(--muted);letter-spacing:.5px;margin:18px 0 8px;font-weight:700;
+  border-bottom:1px solid #eaecf0;padding-bottom:5px;}
+html[data-theme="dark"] .cl-date{border-color:#3a414b;}
+.changelog-list > li{margin:0;padding:5px 0 5px 0;border-bottom:1px dotted #e8eaee;font-size:13.5px;line-height:1.6;}
+html[data-theme="dark"] .changelog-list > li{border-color:#363d47;}
+.changelog-list .tag{display:inline-block;min-width:40px;text-align:center;font-size:11px;padding:1px 6px;border-radius:9px;
+  background:#eef3fb;color:#3a6ea5;margin-right:8px;white-space:nowrap;}
+html[data-theme="dark"] .changelog-list .tag{background:#2b3a4d;color:#8fb8e0;}
+.changelog-list .tag.fix{background:#fdf0e8;color:#b45c22;}
+html[data-theme="dark"] .changelog-list .tag.fix{background:#4a3529;color:#e0a878;}
+.changelog-list .tag.new{background:#eaf6ee;color:#237a45;}
+html[data-theme="dark"] .changelog-list .tag.new{background:#294235;color:#84c99e;}
 /* BGM 浮动控件（内联，保证根目录页独立可用） */
 .bgm-ctrl{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:6px;
   background:#fff;border:1px solid #d8dce2;border-radius:24px;padding:6px 10px;box-shadow:0 2px 10px rgba(0,0,0,.12);}
@@ -92,259 +96,98 @@ html[data-theme="dark"] .bgm-toggle.playing{background:#4c8fd0;color:#fff;}
 <div class="mw-body">
   <h1 class="mw-page-title-main">本站更新记录 <span class="cnsub">Changelog</span></h1>
   <div class="mw-content">
-    <div class="note">本站持续维护中，以下为近期面向玩家的主要更新。数据以官方最新版本为准，如有出入欢迎反馈。</div>
+    <div class="note">按日期倒序，一条一行。数据以官方最新版本为准，如有出入欢迎反馈。</div>
+
     <div class="cl-date">2026-12-13</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>宝典板块勘误：7 个武器/格挡页共 41 处数值订正</h3>
-          <p><span class="tag">勘误</span>与官方 Wiki <b>Weapon_and_Parry_Codex</b> 及各武器模板（当前修订截至 2026-08-11）逐条核对，发现本站旧版宝典描述沿用早期数值，现按官方现行数据订正 <b>41 处</b>：格挡 3 处（守护 / 龟甲 / 镜反）、弓箭 7 处、细剑 4 处、钓鱼 7 处、锤类 4 处、剑术 7 处、徒手 9 处。例：格挡「龟甲」由旧「每仇恨生物减伤 1.5%/级（上限 5）」改为官方「常驻减伤 3%/级，处于目标前方弧形内提升至 6%/级」；「镜反」加入常驻减伤 2%/级、法术减伤由 7% 改为 6%；弓箭跳弹 300%→350%、穿针 8 次 66%→6 次 100%；徒手龙击改为无视 4 点护甲/级 + 特攻 +10%/级。其余 7 个宝典页（陷阱 / 治疗 / 音乐 / 盗贼 / 药剂 / 法师 / 召唤）及召唤之书 8 个子模板核对后数值一致，无需改动。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>新增「火与冰小型资料片 · 正式补丁说明」页</h3>
-          <p><span class="tag">资料片</span>译自官方论坛 <b>PATCH - Fire and Ice Mini-Expansion</b>（作者 Expo，2026-12-12）：前哨镇扩展（300+ 新房屋、冬季要塞抽奖、扩展野外）、地狱地下城第 2/3 层重制与全新第 4 层、地狱余烬之心护符、冬季护符（地区色调 + 100 万金币进度条 + 每区限 1 枚）、房屋 70 天翻新与每年一次紧急翻新增益图标、房屋抽签不再公布中奖者、<b>争议 IDOC</b>（8x8 以下房屋 50% 触发、12 格占领旗帜、橙名 5 分钟、每秒 1 控制点、60 分钟结算与 24 小时独家摆放权）、补给联络官三档周经验加成（2/2.5/3%）、试炼坑与 Omni 区域装备祝福、公共 PvP Omni 阶段移除、Omni 战利品改由英雄之书领取、Boss 随从伤害计入体型增大与战利品数值上调、传说之书免配对免解码、腿伤与远程武器 / 格挡 PvP 调整、阵营参与限制与计分上调、13 种新色调。<b>48 张官方配图</b>随页上线。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>新增「地狱喷发 · 普雷瓦利亚商贩商品」页</h3>
-          <p><span class="tag">时装</span>译自官方论坛 <b>PATCH - Inferno Eruption Prevalian Merchant Items</b>（作者 Expo，2026-12-11）：限时上架 2026-12-12 至 2027-01-10。含<b>永不返场</b>的限定色「微光岩浆」（Shimmer Magma，Hue 4265）16 类可购物品（布料 / 各类染色 / 提灯 / 纹身 / 饮具补充装等）、法术色调系列、地狱 2026 季节装饰 6 组（地狱旗帜、火山石、大中小地狱火盆、凤凰火盆），以及永久加入商贩的熔岩地砖 / 沸腾地砖 / 边缘 / 熔岩气泡 / 熔岩火焰系列。<b>8 张官方配图</b>（含动态 GIF）随页上线。</p>
-        </div>
-      </li>
+      <li><span class="tag fix">勘误</span><a href="codex/index.html">宝典板块勘误</a>：7 个武器/格挡页共 41 处数值对齐官方现行模板（格挡 3、弓箭 7、细剑 4、钓鱼 7、锤类 4、剑术 7、徒手 9）。</li>
+      <li><span class="tag new">新增</span><a href="patch/fire-and-ice-mini-expansion-2026.html">火与冰小型资料片 · 正式补丁说明</a>：前哨镇扩展、地狱第 4 层、冬季护符、争议 IDOC、Omni / Boss / 阵营改动、13 种新色，附 48 张官方配图。</li>
+      <li><span class="tag new">新增</span><a href="patch/inferno-eruption-merchant-2026.html">地狱喷发 · 普雷瓦利亚商贩商品</a>：绝版限定色「微光岩浆」Hue 4265、季节装饰与永久熔岩系列，附 8 张官方配图（含动态 GIF）。</li>
     </ul>
+
     <div class="cl-date">2026-12-04</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「Beta 客户端测试补丁」页</h3>
-          <p><span class="tag">补丁</span>官方测试客户端补丁帖 <b>BETA CLIENT Test patch for Action Queue, Looting and Inventory</b> 全文汉化：动作队列与 Razor 统一 lift/drop 与双击通道（Razor 动作队列选项移至客户端常规）、网格拾取新增「全部拾取 / 取消拾取」与「开尸」按钮（死亡时记住背包与穿戴位置，拾回后自动还原）、窥探 50 点以上可视觉翻检他人物品、偷窃改为「盗贼目标」机制（60 秒过期、新宏 <code>SetThievesTarget</code> / <code>StealThievesTarget</code>）、计数器修复「小袋 bug」、目标选择新增力场 / 范围 / 射程圆环预览与视线拦截。</p>
-          <p><span class="tag">媒体</span>随页上线 <b>3 段官方演示视频</b>（mp4）与 6 张界面截图。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="patch/beta-client-action-queue-2026.html">Beta 客户端测试补丁</a>：动作队列、网格拾取、偷盗目标机制、目标选择圆环预览，附 3 段官方演示视频与 6 张截图。</li>
     </ul>
+
     <div class="cl-date">2026-11-30</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「火与冰小型资料片」预告页</h3>
-          <p><span class="tag">预告</span>官方公告 <b>Fire &amp; Ice Update Coming Soon</b> 全文汉化：地狱地下城翻新（重制第 2、3 层 + 全新第 4 层 + 地狱余烬之心护符）、前哨镇冬日焕新与无房屋野外区域（新兴趣点、藏宝图点位与全新可驯服生物）、280+ 房屋地块分批入 IDOC 抽签、前哨冬季要塞房屋抽签，以及阵营与 PvP / 传说之书简化 / Omni 系统改版等汇总。上线时间 <b>2026-12-12 11:00 EST</b>，附官方主视觉。正式补丁说明公布后另行搬运。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="patch/fire-and-ice-2026.html">火与冰小型资料片 · 预告</a>：地狱地下城翻新、前哨镇焕新、280+ 房屋地块 IDOC 抽签、Omni 改版，附官方主视觉。</li>
     </ul>
+
     <div class="cl-date">2026-11-21</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「狩猎场活动 2026」限时活动页</h3>
-          <p><span class="tag">新增</span>译自官方论坛活动帖 <b>Hunting Grounds</b>（作者 Luthius）：一周猎鹿竞赛全机制——许可证入场、潜藏/追踪/射击/剥取四种狩猎行动、鹿群平静/紧张/逃窜三态与命中率表、15 发弹药、每 3 个鹿角自动升级武器、<b>风向机制</b>（官方橙色标注的今年新增，本页同步橙色呈现）、排名百分比与 6 档奖品。30 张官方配图随页上线。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>新增「感恩节 2026 · 普雷瓦利亚商人商品」活动页</h3>
-          <p><span class="tag">新增</span>译自官方论坛 <b>Thanksgiving 2026 Prevalian Merchant Items</b>（作者 Expo）：森林系穿着 11 件、秋日装饰 8 组（狩猎侏儒、鹿/陆行鸟/熊足迹、丰收野餐篮、四种秋藤等），并附 2025 商品<b>永不返场</b>清单（林守套装、鹿角面具、火鸡玩偶、丰饶容器等）。42 张官方配图，11 月 20 日至 29 日上架。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>新增「第 52 届官方马术锦标赛」赛事页</h3>
-          <p><span class="tag">新增</span>译自官方论坛 <b>52nd Official Jousting Tournament</b>（作者 Expo）：11 月 28 日晚 9 点（EST）开赛，自带马术长枪与盾牌、骑乘参赛，报名费 10 点马术积分；冠军获黄金马术长枪、25 枚普雷瓦利亚金币与刻名奖牌。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="patch/hunting-grounds-2026.html">狩猎场活动 2026</a>：猎鹿竞赛全机制与风向机制、排名奖品，附 30 张官方配图。</li>
+      <li><span class="tag new">新增</span><a href="patch/thanksgiving-2026-prevalian.html">感恩节 2026 商贩商品</a>：森林系穿着 11 件、秋日装饰 8 组、2025 商品永不返场清单，附 42 张配图。</li>
+      <li><span class="tag new">新增</span><a href="patch/jousting-52.html">第 52 届官方马术锦标赛</a>：赛制、报名费与冠军奖励。</li>
     </ul>
+
     <div class="cl-date">2026-11-06</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「法师宝典 Wizard's Grimoire」宝典分支</h3>
-          <p><span class="tag">新增</span>译自官方 Wiki <b>Wizard's Grimoire</b>（含 <code>SpellTierUpgrades</code> 模板全文），补齐宝典图鉴第 16 个分支。法师宝典是用抄写（Inscription）在「书籍与魔典」分类下制作的祝福（Blessed）物品，双击进入绑定角色的<b>法师档案</b>，档案永久保存、丢书不丢进度。</p>
-          <p><span class="tag">门槛</span>须 <b>80 魔法（Magery）</b>，并至少 <b>80 冥想（Meditation）</b>或 <b>80 魔法评估（Eval Int）</b>，否则宝典不生效。</p>
-          <p><span class="tag">成长</span>击杀生物累积法师经验，第 1 点需 <b>1000</b> 经验、此后每点比上一点多 1000，最多 <b>40 点</b>；升档成本累计 <b>1 / 3 / 5</b> 点对应 I / II / III 档；点数分配<b>每 5 分钟可重置一次</b>，重置会取消已获得的档位增益。</p>
-          <p><span class="tag">法术表</span>完整收录 <b>25 项</b>法术档位加成（含 4 组共享条目：解毒／大解毒、保护／大保护、诅咒／群体诅咒、吸魔／噬魔，合计覆盖 29 个法术），逐项列出 I / II / III 三档数值，并注明档位加成<b>仅在非 PvP 标记状态生效</b>、且为法术原有效果之外的额外收益。</p>
-          <p><span class="tag">图片</span>官方配图 <b>34 张</b>（5 张界面截图 + 29 个法术图标）已本地托管于 <code>data/images/codex/</code>，页面用同站相对路径引用，不依赖外部图床。</p>
-          <p><span class="tag">导航</span>全站 <b>123 个页面</b>的宝典下拉已加入「法师 Wizard」入口；另将 <b>101 个</b>仍停留在旧版 13 项下拉的页面补齐「盗贼」「药剂」两项，全站宝典下拉统一为 <b>16 项</b>。四个内置导航模板的生成器（gen_commands / gen_mastery / gen_misc_codex / gen_pets）同步更新，防重跑回潮。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>新增「召唤之书 Summoner's Tome」</h3>
-          <p><span class="tag">新增</span>译自官方 Wiki <b>Summoner's Tome</b>（含 8 个 <code>SummonersTome*</code> 法术模板全文），作为宝典图鉴分支收录。召唤之书是用抄写（Inscription）制作的祝福（Blessed）工具书，专门强化 PvM 召唤物，双击进入绑定角色的<b>召唤档案（Summoner Profile）</b>，永久保存、丢书不丢进度。</p>
-          <p><span class="tag">门槛</span>须 <b>80 魔法（Magery）+ 80 通灵（Spirit Speak）</b>；技能不足时只能看档案，拿不到任何加成。</p>
-          <p><span class="tag">升级</span>带召唤物击杀非驯服／非召唤生物累积升级进度，进度的多寡按<b>金币价值 × 伤害占比</b>计算；只用一系则全额记该系，多系混打按系平均分配（两系各 50%、三系各 33%）。每系法术最多解锁 <b>20 点</b>，升档累计成本 <b>1 / 3 / 5</b> 点对应 Tier 1 / 2 / 3；只要该系随从不在场即可重置点数。</p>
-          <p><span class="tag">法术表</span>完整收录 <b>8 系召唤 × 8 项升级 = 64 条</b>中英对照（风元素 / 剑灵 / 恶魔 / 土元素 / 能量漩涡 / 火元素 / 召唤生物 / 水元素），逐条列出三档数值；另含<b>召唤物默认名称</b>功能说明。</p>
-          <p><span class="tag">图片</span>官方配图 <b>14 张</b>（5 张界面截图 + 8 系法术图标 + 默认名称 3 张）已本地托管于 <code>data/images/codex/</code>，页面用同站相对路径引用，不依赖外部图床。</p>
-          <p><span class="tag">导航</span>宝典下拉由 <b>16 项</b>扩至 <b>17 项</b>，全站 <b>125 个页面</b>已加入「召唤 Summoner」入口；四个内置导航模板的生成器同步更新。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="codex/wizard_grimoire.html">法师宝典 Wizard's Grimoire</a>：档案门槛与成长、25 项法术档位加成，附 34 张配图。</li>
+      <li><span class="tag new">新增</span><a href="codex/summoner_tome.html">召唤之书 Summoner's Tome</a>：召唤档案、8 系 × 8 项升级，附 14 张配图。</li>
     </ul>
+
     <div class="cl-date">2026-10-29</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增玩法专题：「用毒 Poison」与「藏宝图与资源图」</h3>
-          <p><span class="tag">新增</span>从官方 <b>2026 年 8 月 11 日 补丁说明</b> 中单拎出三段玩法介绍，去补丁口吻后做成正向玩法专题，并加入全站导航与首页「资料分类」大项：</p>
-          <p><span class="tag">用毒</span><b>用毒 Poison</b>：整理毒药类型（致死 / 重度 / 重度麻痹 / 轻度 / 轻度麻痹）、施毒途径（武器淬毒、毒药工具包、生物互毒、死灵法术）、毒刺机制、随从中毒与治疗，以及中毒减益的实际效果走向。</p>
-          <p><span class="tag">藏宝图</span><b>藏宝图与资源图</b>：合并 <b>Treasure Map Overhaul（藏宝图改版）</b> 与 <b>Resource Maps（资源图）</b> 两部分，涵盖藏宝图挖掘 / 解锁 / 难度、宝藏内容与商人、资源图挖矿奖励、地图碎片与刷新点等。</p>
-          <p><span class="tag">图片</span>两套专题共引用官方配图 <b>37 张</b>（本地托管于 <code>data/images/maps/</code>），随页面一同上线，不依赖外部图床。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="poison.html">用毒 Poison</a> 与 <a href="treasure-maps.html">藏宝图与资源图</a> 两篇玩法专题，附 37 张官方配图。</li>
     </ul>
+
     <div class="cl-date">2026-10-16</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「万圣节 2026 · 普雷瓦利亚商人商品」活动页</h3>
-          <p><span class="tag">新增</span>译自官方论坛活动帖 <b>Halloween 2026 Prevalian Merchant Items</b>（作者 Expo），上架时间 <b>2026-10-16 至 11-01</b>。含限定色「微光秋色 Shimmer Autumnal」（Hue 1700，<b>永不返场</b>，覆盖 17 类可染色物品）、2026 应季穿着 <b>11 件</b>（骨制长靴、蝠翼长靴、公羊头面具、鸦羽斗篷/披肩、双骷髅肩甲、挖墓人提灯、绷带四件套）、应季装饰 <b>6 组</b>（南瓜幽灵、冒烟坩埚、吸血鬼钢琴、生物保存罐、幽灵显形、幻影镜、弗兰克玩偶等），以及 2025 商品「<b>最后机会</b>」清单（穿着 10 件 + 装饰 4 组）。</p>
-          <p><span class="tag">图片</span>官方配图 <b>34 张</b>（全部左对齐；着装商品两列网格排布、图注随列宽换行；装饰动画图不受全站 320px 上限约束）已本地托管，随「版本更新」索引卡片同步上线。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="patch/halloween-2026-prevalian.html">万圣节 2026 商贩商品</a>：限定色微光秋色、应季穿着与装饰、2025 最后机会清单，附 34 张配图。</li>
+    </ul>
+
     <div class="cl-date">2026-10-13</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「2026 年 10 月 12 日 补丁说明」中文页</h3>
-          <p><span class="tag">新增</span>译自官方论坛补丁帖 <b>Patch Notes for October 12, 2026</b>（作者 Luthius），共 <b>29 节</b>：租赁商人体系大改（每日维护费 500,000 / 5,000,000 封顶、<b>一键收取全部金币</b>、解雇仍有物品的商人、公会/盟友 100% 折扣显示为「免费」）、回声菜单下拉与循环、船舰<b>恶名</b>与攻击伤害追踪（15 分钟 1 点上限、每日衰减 1/2/3 点）、争夺海洋 Boss 区域、宝典配置方案显示总点数（红线升级）、分发战利品袋与银行排队、怪物洗牌（下注上限升至 <b>25,000</b>、生物新增动画）、训练武器伤害上限 1 点、钓竿快速装备、容器图形更新 100+ 等。</p>
-          <p><span class="tag">图片</span>官方配图 <b>24 张</b>（全部来自 i.imgur.com）已本地托管，随「版本更新」索引卡片与全站导航同步上线。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="patch/2026-10-12.html">2026 年 10 月 12 日补丁说明</a>：29 节，租赁商人、船舰恶名、怪物洗牌、容器图形更新等，附 24 张配图。</li>
     </ul>
+
     <div class="cl-date">2026-10-05</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「装备属性（魔法物品修饰词）」专题页</h3>
-          <p><span class="tag">新增</span>译自官方 Wiki <b>Modifiers</b> 条目：整理武器 / 护甲 / 法术书与奥术法杖 / 乐器 四类装备的<b>魔法物品修饰词</b>（耐久、精准、伤害、屠戮、防护、效能、技艺等层级与加成数值），以及铁锭 / 皮革 / 木板三类<b>材料加成</b>全表；并附两张官方「精制 vs 魔法物品」对比概览图。已加入全站导航与首页卡片。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>「宝典图鉴」补全官方配图（武器宝典 / 陷阱 / 治疗）</h3>
-          <p><span class="tag">图片</span>为宝典页补齐官方配图：10 个武器与格挡宝典页各加入官方<b>宝典物品图标</b>与<b>宝典界面示意</b>（姿态 / 终结技 / 武器能力菜单、宝典热键栏）；<b>陷阱宝典</b>补 7 张（容器陷阱 / 地面陷阱制作 / 放置 / 半径标记 / 收回 / 引爆器 / 引爆伤害）；<b>治疗宝典</b>补 1 张物品示意；索引页新增<b>系统示意图</b>组图 7 张（终结技档位 / 武器能力热键栏 / 能力就绪提示等）。新增 25 张官方配图均本地托管、jsdelivr 引用。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>宠物技能译名修正 · 新增「状态效果与破甲机制」权威口径</h3>
-          <p><span class="tag">修正</span>对齐官方术语：<b>气流吐息 Air Breath</b> 减益由「削弱」更正为<b>虚弱 Weaken</b>；<b>梦境沉眠 Dreamlull</b> 减益由「压制」更正为<b>诅咒 Hex</b>（并同步修正破法 Spellbreak 等上游翻译源，避免重跑流水线回退）。宠物被动技能标签表同步刷新（诅咒类现正确计入 5 只宠物）。</p>
-          <p><span class="tag">新增</span>宠物图鉴下新增 <b>状态效果与破甲机制</b> 页，讲清 Hex 降魔抗 / Weaken 降伤害 / Pierce 降护甲 / Cripple 降防御 / Hinder 定身+眩晕 / Entangle 只定身 / Hamstring 减速，以及护甲魔抗地板 0、溢出固定档（非等值转伤）的破甲规则与 Scour / Punishment 天赋联动。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>「装备属性」表格改版：补齐官方表头图标 · 排版对齐官方</h3>
-          <p><span class="tag">图片</span>照官方 Wiki 样式为各表格加<b>表头图标</b>：武器（剑）/ 护甲（链甲）/ 法术书与奥术法杖 / 乐器（鼓槌）四表顶部新增「图标 + 居中标题」表头行；铁锭 / 皮革 / 木板三张材料表<b>逐行补材料图标</b>（成品材料 + 精制行的铁匠锤 / 缝纫包 / 锯子等工具图标），共新增 <b>38 张</b>官方图标，本地托管、jsdelivr 引用。</p>
-          <p><span class="tag">优化</span>排版对齐官方：修饰词表由「单列铺满」改为<b>双列并排</b>（武器+护甲、法术书+乐器），表格宽度改为<b>按内容自适应</b>，解决此前两列表格列宽被拉满、右侧大片留白的问题；分类行改用官方配色（<code>#334159</code>）居中显示，层级更清晰。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="modifiers.html">装备属性（魔法物品修饰词）</a>：四类装备修饰词与三类材料加成全表。</li>
+      <li><span class="tag">图片</span><a href="codex/index.html">宝典图鉴补全官方配图</a>：10 个武器/格挡页 + 陷阱 + 治疗 + 索引，新增 25 张。</li>
+      <li><span class="tag fix">修正</span>宠物技能译名对齐官方（气流吐息＝虚弱、梦境沉眠＝诅咒），并新增「状态效果与破甲机制」页。</li>
+      <li><span class="tag">优化</span>装备属性表格补表头图标、改双列自适应排版。</li>
     </ul>
+
     <div class="cl-date">2026-09-30</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>宝典图鉴补全：新增「盗贼宝典」「药剂宝典」中文页</h3>
-          <p><span class="tag">新增</span>对照官方 Wiki 全量普查，补齐此前未上线的两类宝典：<b>盗贼宝典 Thieves Codex</b>（盗贼公会行窃 / 抢劫强化，8 项升级：伪装 / 干扰 / 勒索 / 被忽视 / 洗劫 / 暴徒 / 影手 / 不留痕迹，含 Ruffian 与 Shadow Hands 的技能替代机制说明）与 <b>药剂宝典 Potion Codex</b>（药剂效果与实用性强化，8 项升级：腐蚀 / 弹链 / 灵药 / 自由 / 混合效果 / 万灵药 / 精炼 / 易爆）。</p>
-          <p><span class="tag">图片</span>两页共 <b>4 张</b>官方配图（盗贼宝典主图 + 盗窃 / 抢劫成功 GIF 动画 + 药剂宝典主图）已本地托管，经 jsdelivr CDN 引用；宝典图鉴下拉与索引列表同步新增入口，全站 15 个宝典页导航已完成互通。</p>
-          <p><span class="tag">说明</span>此前已上线：武器与格挡 10 分支（奥术 / 弓箭 / 双持 / 细剑 / 钓鱼 / 锤类 / 剑术 / 投掷 / 徒手 / 格挡）、陷阱工具包、治疗宝典、音乐宝典。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="codex/thieves_codex.html">盗贼宝典</a> 与 <a href="codex/potion_codex.html">药剂宝典</a>，各 8 项升级，附 4 张配图。</li>
     </ul>
+
     <div class="cl-date">2026-09-19</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「西葫芦丰收大师 2026」活动页（官方论坛 PATCH 帖汉化）</h3>
-          <p><span class="tag">新增</span>译介官方论坛公告帖 <b>PATCH - Zucchini Harvestmaster 2026 Prevalian Merchant Items</b>：收录 <b>2026 限定色相「微光红棕 Shimmer Roan」（Hue 1696）</b>及其 <b>18 项</b>可染色品类（布料 / 各类染料 / 提灯 / 船漆等）；<b>8 件</b>丰收节庆服饰 —— 背挂镰刀、麻布胸衣、拼布丰收裙、麻布厚底靴、破旧丰收裙、稻草人面具、麻布护臂、丰收者之帽；<b>西葫芦主题季节装饰</b> —— 盆栽与壁挂/立柱藤架、动态瓜灯与干草堆、地精玩偶与小动物、柳条家具与市集摊位、柳条箱；以及 <b>闪耀繁盛奇物染料 Shimmer Flourish Curio Dye</b>。</p>
-          <p><span class="tag">活动</span>本批限时商品上架期为 <b>2026 年 9 月 18 日 – 9 月 27 日</b>，活动限定、过期下架。</p>
-          <p><span class="tag">补遗</span>同页整理 <b>2025 桃子丰收大师「最后机会 LAST CHANCE」</b>清单：4 件服饰（手持水桶 / 头巾 / 工装背带裤 / 工作靴）与桃子市场摊位、大小桃树、果酱摊等装饰。</p>
-          <p><span class="tag">图片</span>全页 <b>24 张</b>配图（含动态 GIF）已本地托管，不依赖外部图床；「版本更新」索引页同步加入口卡片。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="patch/zucchini-harvestmaster-2026.html">西葫芦丰收大师 2026</a>：限定色微光红棕、8 件节庆服饰、季节装饰，附 24 张配图。</li>
     </ul>
+
     <div class="cl-date">2026-09-13</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「精通链」「命令大全」栏目 · 首页分类改版</h3>
-          <p><span class="tag">新增</span>译介官方 Wiki 的 <b>Mastery Chain（精通链）</b>：含 <b>10 大类约 75 项链环奖励值大表</b>（青铜 / 白银 / 黄金 / 腐化四档数值、可选升级项与叠算方式）、<b>30 级链环解锁 XP 需求表</b>，以及链环外观、防抬锁、移除与重铸界面等 <b>19 张官方配图</b>。</p>
-          <p><span class="tag">新增</span>译介官方 Wiki 的 <b>Commands（命令大全）</b>：收录 <b>323 条</b>游戏内命令（菜单 / 机制 / 文本显示 / 船舰 / 宝典 / 元素 / 公会 / 骑士 / 死灵 / 阵营，共 10 类）与 <b>9 条 ClassicUO 客户端命令</b>，含 <b>11 张官方分类图标</b>；支持按分类快速跳转与页内检索。</p>
-          <p><span class="tag">新增</span><b>毒药工具包（Poison Kit）</b>页面并入「元素精通」栏目（元素列表下方「相关系统」）：含系统总览、经验与升级点规则、菜单操作说明、<b>8 项升级的 1/2/3 阶位数值表</b>与 4 张官方配图。</p>
-          <p><span class="tag">导航</span>全站顶部导航新增两个独立入口「<b>精通链</b>」「<b>命令大全</b>」（依次位于「元素精通」之后），首页「资料分类」同步加入口卡片。</p>
-          <p><span class="tag">改版</span>首页「资料分类」改为<b>每行 5 个</b>的固定网格（窄屏自适应为 3 列 / 单列），并调整入口顺序：第一行为 版本更新 · 技能详解 · 元素精通 · 宝典图鉴 · <b>宠物图鉴</b>。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>宠物技能数据全面校正（对齐官方最新版本）</h3>
-          <p><span class="tag">修正</span>官方调整了宠物技能的<b>类型判定</b>：<b>蛛网 Web</b>、<b>弱化蛛网 Weakening Web</b>、<b>碾压 Crush</b>、<b>火焰撕咬 Firebite</b>、<b>绞缠 Constrict</b>、<b>窒息 Choke</b>、<b>法术毒液 Spellvenom</b>、<b>镜像 Mirror</b>、<b>掘地 Burrow</b>、<b>放电 Discharge</b> 共 <b>10 个技能由「冷却 / 天赋」改判为「被动」</b>——它们都是按几率触发的近战或施法追加效果。技能大全与 <b>254 个宠物详情页</b>已同步归位。</p>
-          <p><span class="tag">修正</span>同步官方平衡调整的 <b>38 项技能数值</b>，并补上被动技能新增的「15 秒内重复触发则几率降至 33%」机制说明。</p>
-          <p><span class="tag">移除</span>官方已下架的 <b>骡子 Mule</b>（原属 29 种生物）与 <b>原始狂怒 Primal Rage</b> 条目；野蛮原初者按官方现状改为拥有 <b>狂乱 Frenzy</b> 与 <b>激怒 Enrage</b>。</p>
-          <p><span class="tag">新增</span>宠物技能大全的<b>每个技能下方列出「拥有此技能的宠物」</b>（可点击直达生物详情页，共 354 条链接），页首并加<b>技能类型说明表</b>（天赋 / 被动 / 冷却的触发方式）。</p>
-          <p><span class="tag">优化</span>宠物详情页的技能名称改为<b>中英对照</b>，鼠标悬浮即可查看该技能的详细说明。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>可驯服生物列表新增「控制类状态」术语对照</h3>
-          <p><span class="tag">新增</span>「可驯服生物」列表页的标签说明区新增「<b>控制类状态</b>」条目，讲清四条最易混淆的限制行动类状态：<b>缠绕</b> Entangle（Entangle / Constrict / Choke / Grasp / Pinch 等蛛网绞缠类，困住生物）、<b>定身</b> Hinder（施加于<b>生物</b>）、<b>断筋</b> Hamstring（同一效果施加于<b>玩家</b>），以及属于削弱类的<b>残废</b> Cripple（降低防御、更易被命中，<b>并不限制移动</b>）。</p>
-          <p><span class="tag">译名</span>Hinder 在部分汉化版本中译作「阻碍」，本站统一采用 <b>定身</b>。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="mastery/index.html">精通链</a>（10 类链环奖励 + 解锁 XP 表）与 <a href="commands/index.html">命令大全</a>（323 条游戏命令 + 9 条客户端命令）。</li>
+      <li><span class="tag fix">修正</span>宠物技能数据全面校正：10 个技能改判被动、38 项数值调整、下架骡子与原始狂怒。</li>
+      <li><span class="tag new">新增</span>可驯服生物列表「控制类状态」术语对照（缠绕 / 定身 / 断筋 / 残废）。</li>
     </ul>
+
     <div class="cl-date">2026-08-31</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>宠物天赋模拟器 · 整体并入「智能配宠向导」</h3>
-          <p><span class="tag">宠物</span>原「宠物天赋模拟器」的全部功能已整合进 <b>智能配宠向导</b>（宠物图鉴 → 智能配宠向导），原独立入口移除。</p>
-          <p><span class="tag">天赋</span>天赋卡支持<b>光标悬停查看说明</b>（tooltip 跟随）；重置按钮可<b>彻底清空本系加点</b>，自由重新分配。</p>
-          <p><span class="tag">汇总</span>新增<b>伤害加成汇总面板</b>（与玩法说明并排展示），支持<b>一键复制</b>汇总文本，方便分享配队方案。</p>
-          <p><span class="tag">修复</span>修复队伍跟随数统计：按宠物<b>占用控制槽</b>累加（如 Cave Gorger 占 3 槽计为 3/5），而非按只数统计；标签栏移至各系天赋表顶部。</p>
-        </div>
-      </li>
+      <li><span class="tag">整合</span>宠物天赋模拟器并入 <a href="pets/team-builder.html">智能配宠向导</a>，新增伤害加成汇总面板与一键复制。</li>
     </ul>
+
     <div class="cl-date">2026-08-29</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>可驯服宠物列表 · 新增「攻击速度」「Underdog 伤害加成」两列</h3>
-          <p><span class="tag">宠物</span>列表新增每只宠的攻击速度展示。</p>
-          <p><span class="tag">宠物</span>新增 <b>Underdog 伤害加成</b> 列：按玩家「驯兽 / 驯兽知识」均取 120 计算，列出每只宠可享受的伤害加成百分比，并在「基础伤害」列直接呈现加成后的数值。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>基础伤害列 · 加成前后双层对比</h3>
-          <p><span class="tag">宠物</span>当 Underdog 加成 &gt; 0% 时，基础伤害列改为双行显示：<b style="color:#1e8e3e">上层为加成后数值（绿色）</b>，下层为原基础数值（小字斜体）。排序按加成后数值进行。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>全站表格 · 中英文竖排优化</h3>
-          <p><span class="tag">样式</span>表格中「中文值 + 英文」改为<b>中文在上、英文在下</b>的竖排，更清晰美观；浅色 / 深色模式均自适应。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="pets/index.html">可驯服宠物列表</a>增加攻击速度与 Underdog 伤害加成两列。</li>
+      <li><span class="tag">优化</span>基础伤害列加成前后双层对比；全站表格中英竖排。</li>
     </ul>
+
     <div class="cl-date">2026-08-27</div>
     <ul class="changelog-list">
-      <li>
-        <div class="cl-card">
-          <h3>新增「音乐宝典 Bard Codex」中文页</h3>
-          <p><span class="tag">宝典</span>翻译上线官方音乐宝典，含 8 项升级详解。其中 <b>Ensemble</b> 与 <b>Reverb</b> 两项经作者实测对宠物无效，已加注说明。</p>
-        </div>
-      </li>
-      <li>
-        <div class="cl-card">
-          <h3>全站导航与首页分类重整</h3>
-          <p><span class="tag">导航</span>左侧固定导航按首页分类统一顺序（版本更新 → 技能 → 元素 → 宝典图鉴 → 宠物图鉴 → 船舰系统），新增标签不再挤占宠物位置。</p>
-        </div>
-      </li>
+      <li><span class="tag new">新增</span><a href="codex/bard_codex.html">音乐宝典 Bard Codex</a>，8 项升级详解。</li>
+      <li><span class="tag">优化</span>全站导航与首页分类重整。</li>
     </ul>
   </div>
 </div>
 <footer class="site-footer">
-  <div>UO Outlands 中文资料库 · 本站更新记录 · 2026-10-05</div>
+  <div>UO Outlands 中文资料库 · 本站更新记录 · 2026-12-13</div>
 </footer>
 <audio id="bgm" loop preload="auto" src="assets/music/buccaneers-den.mp3"></audio>
 <div class="bgm-ctrl" id="bgmCtrl">
