@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>版本更新 · 火与冰小型资料片正式补丁说明 | UO Outlands 中文资料库</title>
+<link rel="stylesheet" href="style.css?v=20260913_1">
+<link rel="stylesheet" href="../assets/theme.css">
+<script src="../assets/theme.js"></script>
+<style>
+.mw-content img{display:block;max-width:100%;height:auto;margin:14px 0;border:1px solid #d8dde5;border-radius:6px;background:#fff;}
+.patch-figure{margin:14px 0;}
+.patch-figure figcaption{text-align:left;font-size:.82em;color:#7a7f87;margin:4px 0 18px;}
+.toc{margin:16px 0;padding:12px 18px;background:#f6f8fa;border:1px solid #d8dde5;border-radius:8px;}
+.toc ul{margin:6px 0 0;padding-left:22px;columns:2;column-gap:24px;}
+.toc li{margin:2px 0;break-inside:avoid;}
+.chg{color:#e07a1f;font-weight:600;}
+</style>
+</head>
+<body class="side-nav-page">
+<nav class="site-nav">
+  <span class="nav-brand">UO Outlands 中文资料库</span>
+  <a href="../index.html">首页</a>
+  <a href="../patch/index.html">版本更新</a>
+  <a href="../skills/index.html">技能详解</a>
+  <a href="../elements/index.html">元素精通</a>
+  <a href="../mastery/index.html">精通链</a>
+  <a href="../commands/index.html">命令大全</a>
+  <a href="../modifiers.html">装备属性</a>
+  <a href="../poison.html">用毒 Poison</a>
+  <a href="../treasure-maps.html">藏宝图与资源图</a>
+  <a href="../razor/index.html">Razor 脚本</a>
+  <div class="nav-dropdown">
+    <a href="../codex/index.html">宝典图鉴</a>
+    <div class="nav-menu">
+      <a href="../codex/arcane.html">奥术 <span class="en">Arcane</span></a>
+      <a href="../codex/archery.html">弓箭 <span class="en">Archery</span></a>
+      <a href="../codex/dual-wielding.html">双持 <span class="en">Dual Wielding</span></a>
+      <a href="../codex/fencing.html">细剑 <span class="en">Fencing</span></a>
+      <a href="../codex/fishing.html">钓鱼 <span class="en">Fishing</span></a>
+      <a href="../codex/macing.html">锤类 <span class="en">Macing</span></a>
+      <a href="../codex/swords.html">剑术 <span class="en">Swords</span></a>
+      <a href="../codex/throwing.html">投掷 <span class="en">Throwing</span></a>
+      <a href="../codex/wrestling.html">徒手 <span class="en">Wrestling</span></a>
+      <a href="../codex/parrying.html">格挡 <span class="en">Parrying</span></a>
+      <a href="../codex/trap.html">陷阱 <span class="en">Trap</span></a>
+      <a href="../codex/healers_codex.html">治疗 <span class="en">Healers</span></a>
+      <a href="../codex/bard_codex.html">音乐 <span class="en">Bard</span></a>
+      <a href="../codex/thieves_codex.html">盗贼 <span class="en">Thieves</span></a>
+      <a href="../codex/potion_codex.html">药剂 <span class="en">Potion</span></a>
+      <a href="../codex/wizard_grimoire.html">法师 <span class="en">Wizard</span></a>
+      <a href="../codex/summoner_tome.html">召唤 <span class="en">Summoner</span></a>
+    </div>
+  </div>
+  <div class="nav-dropdown">
+    <a href="../pets/index.html">宠物图鉴</a>
+    <div class="nav-menu">
+      <a href="../pets/index.html">可驯服宠物</a>
+      <a href="../pets/follower-abilities.html">宠物技能大全</a>
+      <a href="../pets/team-builder.html">智能配宠向导</a>
+    </div>
+  </div>
+  <div class="nav-dropdown">
+    <a href="../ships.html">船舰系统</a>
+    <div class="nav-menu">
+      <a href="../ships.html">船舰系统总页</a>
+      <a href="../ships-newbie.html">新手第一条船</a>
+    </div>
+  </div>
+</nav><div class="mw-body"><div class="mw-content">
+<h1>火与冰小型资料片 · 正式补丁说明（2026-12-12）</h1>
+<nav class="breadcrumb"><a href="index.html">版本更新</a> › 火与冰小型资料片 · 正式补丁说明（2026-12-12）</nav>
+<blockquote>译自官方论坛 <a href="https://forums.uooutlands.com/index.php?threads/fire-and-ice-mini-expansion.6416/" target="_blank" rel="noopener">PATCH - Fire and Ice Mini-Expansion</a>（Expo，2026-12-12）。<b>完整原文</b>：前哨镇扩展、地狱地下城大改、冬季护符、房屋衰退与争议 IDOC、补给联络官经验加成、Omni 系统、Boss 与传说之书、PvP 与阵营调整、新色调。</blockquote>
+<nav class="toc"><b>本页目录</b><ul><li><a href="#sec1">前哨镇扩展（Outpost Expansion）</a></li><li><a href="#sec2">地狱地下城扩展（Inferno Dungeon Expansion）</a></li><li><a href="#sec3">冬季护符（Winter Amulets）</a></li><li><a href="#sec4">房屋衰退（Housing Decay）</a></li><li><a href="#sec5">争议 IDOC（Contested IDOCs）</a></li><li><a href="#sec6">补给联络官（Supply Liason，经验加成）</a></li><li><a href="#sec7">试炼坑（Pit Trials）</a></li><li><a href="#sec8">Omni 系统</a></li><li><a href="#sec9">Boss</a></li><li><a href="#sec10">传说之书（Lore Books）</a></li><li><a href="#sec11">PvP 机制（PvP Mechanics）</a></li><li><a href="#sec12">阵营（Factions）</a></li><li><a href="#sec13">PvP 活动（PvP Events）</a></li><li><a href="#sec14">新色调（New Hues）</a></li></ul></nav>
+<h2 id="sec1">前哨镇扩展（Outpost Expansion）</h2>
+<p>前哨镇（Outpost）迎来季节性外观焕新，加入全新冬日景观与装饰。</p>
+<p>周边野外区域大幅扩展，新增多个兴趣点、怪物刷新点、藏宝图与资源图点位，以及可驯服生物。</p>
+<p>前哨镇附近新增 <b>300 余栋房屋</b>。</p>
+<p>未来数周内，这些新房屋将陆续自动转为<b>房屋抽签（Housing Lottery）</b>，玩家可通过普雷瓦利亚（Prevalia，赌场北侧）的<b>房屋倒塌抽签官方 NPC</b> 购买抽签券。</p>
+<p>部分前哨镇附近房屋也将因新的<b>争议 IDOC 系统</b>（见下文）而开放摆放。</p>
+<p>扩展后的野外区域将保持<b>无玩家房屋</b>，并加入全新怪物刷新点。</p>
+<p>一座独一无二的自定义房屋——<b>前哨冬季要塞（Outpost Winter Keep）</b>——将通过独立抽奖放出。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f01_atiacjt.jpg" alt="官方配图 1：f01_img1" /><figcaption>官方配图 1 · f01_img1</figcaption></figure>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f02_antc7dk.jpg" alt="官方配图 2：f02_img2" /><figcaption>官方配图 2 · f02_img2</figcaption></figure>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f03_1crhmgq.png" alt="官方配图 3：f03_img3" /><figcaption>官方配图 3 · f03_img3</figcaption></figure>
+<h2 id="sec2">地狱地下城扩展（Inferno Dungeon Expansion）</h2>
+<p>地狱地下城（Inferno Dungeon）第 2 层与第 3 层已完全重制。</p>
+<p>新增体量空前的<b>第 4 层</b>，大幅扩展地下城整体规模。</p>
+<p>地下城内各处加入全新怪物与可驯服生物。</p>
+<p>全新地下城专属稀有掉落——<b>地狱余烬之心护符（Inferno Cinderheart Amulet）</b>——可在地狱第 4 层狩猎获得。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f04_albpvqj.png" alt="官方配图 4：f04_img4" /><figcaption>官方配图 4 · f04_img4</figcaption></figure>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f05_ezt0ite.jpg" alt="官方配图 5：f05_img5" /><figcaption>官方配图 5 · f05_img5</figcaption></figure>
+<h2 id="sec3">冬季护符（Winter Amulets）</h2>
+<p>冬季护符是今年的季节性节日掉落，获取时间为 <b>2026 年 12 月 12 日上午 11 点 EST 至 2027 年 1 月 3 日上午 11 点 EST</b>。</p>
+<p>冬季护符佩戴于项链层，其色调随获取地区而变化。</p>
+<p>每枚护符均有专属动态贴图，并在角色脚下散发与地区色调对应的动态光源。</p>
+<p>每个地区拥有独立的节日掉落进度条，累计赚取 <b>1,000,000 金币</b>后获得护符。</p>
+<p>玩家始终有随机概率<b>直接瞬间完成</b>某地区所需的剩余进度。</p>
+<p>每个地区（按 OutlandsID 计）只能获得 <b>1 枚</b>护符。</p>
+<h2 id="sec4">房屋衰退（Housing Decay）</h2>
+<h3>翻新房屋（Refreshing Houses）</h3>
+<p>房屋现在必须每 <b>70 天</b>翻新一次，否则将衰退（此前为 35 天）。</p>
+<p><b>共同所有者与好友不再能翻新房屋</b>（现在仅所有者本人可翻新）。</p>
+<p>玩家仍可登录任意账号下的任意角色，翻新其整个 OutlandsID 名下（所有角色/账号）的全部房屋（处理方式与之前相同）。</p>
+<h3>衰退时长 / 阶段（Decay Duration / Stages）</h3>
+<p>房屋菜单与房屋牌不再向所有者、共同所有者、好友显示「崭新如初 / 严重磨损」等衰退阶段。</p>
+<p>取而代之，房屋菜单与房屋牌将显示<b>距离房屋倒塌的精确剩余时间</b>（除非所有者翻新）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f06_h13olzs.png" alt="官方配图 6：f06_img6" /><figcaption>官方配图 6 · f06_img6</figcaption></figure>
+<h3>紧急翻新（Emergency Refresh）</h3>
+<p>每位玩家（按 OutlandsID 计）每年将获得<b>一次自动房屋翻新</b>。</p>
+<p>具体而言：每个日历年中，玩家 OutlandsID 下某角色所有的房屋首次即将倒塌时，将自动翻新而非倒塌。</p>
+<p>若玩家在某日历年已使用紧急翻新，则其所有房屋在房屋菜单中的「距倒塌剩余时间」将以<b>橙色文字</b>显示，旁边还有一个小球按钮。</p>
+<p>玩家可点击或悬停该小球按钮，查看紧急翻新的使用日期。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f07_khhplev.png" alt="官方配图 7：f07_img7" /><figcaption>官方配图 7 · f07_img7</figcaption></figure>
+<h3>日历年重置（Calendar Year Reset）</h3>
+<p>玩家一旦在某日历年触发紧急翻新，则在下一年 <b>1 月 1 日</b>之前，其 OutlandsID 下任意角色拥有的任何房屋均不再享有紧急翻新资格。</p>
+<h3>房屋抽签（Housing Lotteries）</h3>
+<p>已倒塌房屋的房屋抽签（房屋与物品收藏）结算公告，在 Discord 上将<b>不再列出中奖玩家</b>。</p>
+<h2 id="sec5">争议 IDOC（Contested IDOCs）</h2>
+<h3>条件（Conditions）</h3>
+<p>当<b>8x8 或更小</b>的房屋（含商队马车，不含船屋）倒塌时，有 <b>50% 概率</b>不会生成房屋抽签，而是触发一场<b>「争议 IDOC」</b>（即 In Danger of Collapse，即将倒塌）。</p>
+<p>争议 IDOC 发生时，将通过系统消息、城镇传令官与 Discord 公开发布公告。</p>
+<p>争议 IDOC 持续 <b>60 分钟</b>。</p>
+<p>争议 IDOC 会在倒塌房屋原址中央生成一面<b>「占领旗帜」（Claiming Standard）</b>。</p>
+<p>玩家需占据旗帜周围 <b>12 格</b>范围来争夺该区域控制权。</p>
+<p>控制权按<b>角色个体</b>判定（公会或联盟之间不合并积分）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f08_wqvkbm4.png" alt="官方配图 8：f08_img8" /><figcaption>官方配图 8 · f08_img8</figcaption></figure>
+<h3>标记（Flagging）</h3>
+<p>玩家在争议 IDOC 中获得任何控制点后，接下来 <b>5 分钟</b>内将对其他所有同样在任意争议 IDOC 中获得过控制点的玩家变为<b>橙名（可攻击）</b>。</p>
+<p>若玩家此前未被标记，将收到「You are now contesting an IDOC region」的头顶提示。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f09_vhok9oz.png" alt="官方配图 9：f09_img9" /><figcaption>官方配图 9 · f09_img9</figcaption></figure>
+<p>争议 IDOC 的橙名标记在玩家之间<b>无距离限制</b>（战斗可以离开该区域）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f10_yqmpcsf.png" alt="官方配图 10：f10_img10" /><figcaption>官方配图 10 · f10_img10</figcaption></figure>
+<p>玩家将显示一个增益图标，表明自己是争议 IDOC 参与者（类似争议 Boss 的 Boss 房间标记）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f11_5vxfcgo.png" alt="官方配图 11：f11_img11" /><figcaption>官方配图 11 · f11_img11</figcaption></figure>
+<h3>控制与计分（Control and Scoring）</h3>
+<p>每 1 秒，若满足以下全部条件，玩家获得 <b>1 点控制点</b>：</p>
+<ul><li>位于占领旗帜 12 格以内</li><li>角色存活</li><li>角色处于可见状态（未隐身）</li><li>角色不在房屋内</li><li>角色不在船上</li><li>该玩家没有使用多个角色同时尝试争夺信标（否则该玩家将被禁止获得控制点 5 分钟）</li></ul>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f12_kjfwhec.png" alt="官方配图 12：f12_img12" /><figcaption>官方配图 12 · f12_img12</figcaption></figure>
+<p>玩家每获得 15 点，将收到一条系统消息告知其当前控制点总数（即约每 15 秒一次）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f13_yqtrq7y.png" alt="官方配图 13：f13_img13" /><figcaption>官方配图 13 · f13_img13</figcaption></figure>
+<h3>结算（Resolution）</h3>
+<p>争议 IDOC（60 分钟）结束时，将发生以下情况：</p>
+<ul><li>总积分最高的玩家被宣布为胜者，平局随机判定</li><li>胜者获得原房屋占地范围内 <b>24 小时</b>的独家摆放权（即使拆除后重建仍然有效）</li><li>胜者仍须满足所有常规房屋资格要求</li><li>24 小时后，地块恢复正常摆放规则，其他角色可摆放</li><li>临时 PvP 区域与特殊恶名规则在争夺结束时失效，但任何剩余的橙名标记持续时间仍会保留至到期</li></ul>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f14_0hajci4.png" alt="官方配图 14：f14_img14" /><figcaption>官方配图 14 · f14_img14</figcaption></figure>
+<h2 id="sec6">补给联络官（Supply Liason，经验加成）</h2>
+<p>玩家现在可以通过贡献物资换取<b>每周经验加成</b>（适用于所有经验系统，如宝典 Codex、精通链 Mastery Chain、红线 Redline 等）。</p>
+<p>玩家可在普雷瓦利亚社团大厅（Societies Hall）外的<b>补给联络官 Ignatio</b> 处贡献物资。</p>
+<p>双击该 NPC，或在其附近说 <code>"Supply"</code>、<code>"Contribute"</code>、<code>"Experience"</code>，即可打开补给联络官菜单。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f15_9b2af6f.png" alt="官方配图 15：f15_img15" /><figcaption>官方配图 15 · f15_img15</figcaption></figure>
+<h3>物品组与等级档（Item Groups and Tier Levels）</h3>
+<p>补给菜单按<b>物品组</b>划分，代表玩家可贡献以换取每周经验加成的不同物品。</p>
+<p>每个物品组有 <b>3 档经验加成</b>（2.0%、2.5%、3.0%），玩家贡献不同数量的物品即可激活。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f16_c6h0m2t.png" alt="官方配图 16：f16_img16" /><figcaption>官方配图 16 · f16_img16</figcaption></figure>
+<p>多数物品组允许玩家从多种物品类型中选择贡献（例如奥术卷轴或技能精通卷轴）。</p>
+<p>玩家可点击物品组区块中的左/右按钮，在同一物品组内切换物品类型。</p>
+<p>例如，在该物品组中，玩家贡献 1 张技能精通卷轴或 1 张奥术卷轴，均可激活 2.0% 经验加成。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f17_pso9sgh.png" alt="官方配图 17：f17_img17" /><figcaption>官方配图 17 · f17_img17</figcaption></figure>
+<h3>经验加成（Experience Bonuses）</h3>
+<p>获得的经验加成自获取起持续 <b>7 天</b>。</p>
+<p>经验加成为<b>可叠加</b>，与其他经验加成（如组队经验加成、公会恩惠、每周服务器加成、命运 Aspect 等）累加。</p>
+<p>经验加成适用于玩家 OutlandsID 下的<b>所有角色</b>（所有角色与账号）。</p>
+<p>经验加成适用于 Outlands 上所有基于经验的系统（宝典、精通链、红线等）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f18_fwskopk.png" alt="官方配图 18：f18_img18" /><figcaption>官方配图 18 · f18_img18</figcaption></figure>
+<h3>贡献物资与激活经验加成</h3>
+<p>要激活经验加成，点击对应条目旁的大<b>菱形按钮</b>（需双击确认）。</p>
+<p>该物品类型的 <b>「贡献 X」</b>数量将从玩家的银行箱中扣除。</p>
+<p>可存在多个版本的物品（如奥术符文、技能精通卷轴、Aspect 核心等）将从玩家银行箱中<b>随机选取</b>扣除。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f19_mfny7xs.png" alt="官方配图 19：f19_img19" /><figcaption>官方配图 19 · f19_img19</figcaption></figure>
+<h3>生效中的经验加成</h3>
+<p>每个生效中的经验加成会显示<b>绿色对勾</b>，并在条目中显示剩余时间。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f20_ube5kue.png" alt="官方配图 20：f20_img20" /><figcaption>官方配图 20 · f20_img20</figcaption></figure>
+<p>玩家可在右上角 <b>「Current Experience Bonus」（当前经验加成）</b>处查看所有生效中补给经验加成的当前累计值。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f21_gnn1hmf.png" alt="官方配图 21：f21_img21" /><figcaption>官方配图 21 · f21_img21</figcaption></figure>
+<h2 id="sec7">试炼坑（Pit Trials）</h2>
+<p>玩家在试炼坑（Pit Trial）区域内时，其装备与背包物品视为<b>祝福（Blessed）</b>状态。</p>
+<h2 id="sec8">Omni 系统</h2>
+<h3>公共 PvP Omni 阶段（Public PvP Omni Phase）</h3>
+<p>Omni 系统的<b>公共 PvP 部分已被整体移除</b>。</p>
+<p>恶魔堡垒（Daemon Keep）处不再出现公共 Omni 传送门。</p>
+<h3>Omni 机制（Omni Mechanics）</h3>
+<p>玩家在 Omni 区域内时，其装备与背包物品视为<b>祝福（Blessed）</b>状态。</p>
+<p>Omni 副本完成后 <b>2 分钟</b>，玩家将被移出副本。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f22_sd3rodq.png" alt="官方配图 22：f22_img22" /><figcaption>官方配图 22 · f22_img22</figcaption></figure>
+<h3>Omni 链接与战利品（Omni Links and Loot）</h3>
+<p>Omni Boss 始终至少生成 <b>1 条金色链接（Gold Link）</b>［不变］</p>
+<p>Omni Boss 现在始终至少生成 <b>1 瓶红闪电（Redlightning Bottle）</b>作为战利品</p>
+<p>在 Omni Boss 战中每获得 <b>6 条</b>精通链链接，其中 1 条必为<b>腐化链接（Corrupted Link）</b></p>
+<p>每获得 <b>12 条</b>精通链链接，其中 1 条必为<b>金色链接</b></p>
+<p>每获得 <b>8 条</b>精通链链接，额外生成 1 瓶红闪电作为战利品</p>
+<h3>Omni 战利品暂存物（Omni Spoil Items）</h3>
+<p>原本会出现在 Omni Boss 或其召唤的任意随从尸体上的所有战利品，不再直接出现于尸体上，而是转为<b>Omni 战利品暂存物</b>，玩家可稍后领取。</p>
+<p>原本会分布在 Omni 副本各处的所有精通链链接，不再立即出现，而是转为 Omni 战利品暂存物，玩家可稍后领取。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f23_xirnwfn-1.png" alt="官方配图 23：f23_img23" /><figcaption>官方配图 23 · f23_img23</figcaption></figure>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f24_alywksh.png" alt="官方配图 24：f24_img24" /><figcaption>官方配图 24 · f24_img24</figcaption></figure>
+<p>Omni 副本内的生物尸体上不再有物品，而是稍后以 Omni 战利品暂存物形式领取。</p>
+<h3>英雄之书与领取 Omni 战利品（Tome of Heroism and Retrieving Omni Spoil Items）</h3>
+<p>Omni 副本完成后，该副本中产生的所有 Omni 战利品暂存物（战利品与精通链）均可从用于召唤 Omni Boss 的<b>英雄之书（Tome of Heroism）</b>中领取。</p>
+<p>双击英雄之书将显示其菜单，展示还剩多少 Omni 战利品暂存物可领取。</p>
+<p>单击一本已完成的英雄之书，同样会显示剩余可领取的 Omni 战利品暂存物数量。</p>
+<p>注：所有可堆叠的 Omni 战利品暂存物将<b>自动堆叠</b>以减少物品数量。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f25_jbqdcnm.png" alt="官方配图 25：f25_img25" /><figcaption>官方配图 25 · f25_img25</figcaption></figure>
+<h3>领取物品（Item Retrieval）</h3>
+<p>满足以下条件时，玩家可从已完成的英雄之书中领取 Omni 战利品暂存物：</p>
+<ul><li>英雄之书位于玩家背包或冒险者挎包中</li><li>玩家当前处于房屋内</li></ul>
+<p>点击菜单中的<b>「Retrieve Items」（领取物品）</b>按钮，光标将变为可指定容器的状态，玩家可点击一个容器将战利品放入（容器必须是玩家可访问的）。</p>
+<p>玩家也可点击自己，将战利品放入自己的背包。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f26_8ttkpgt.png" alt="官方配图 26：f26_img26" /><figcaption>官方配图 26 · f26_img26</figcaption></figure>
+<p>选择可访问的容器后，系统将尝试把尽可能多的物品取出并放入目标容器。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f27_jkkhfgu.png" alt="官方配图 27：f27_img27" /><figcaption>官方配图 27 · f27_img27</figcaption></figure>
+<p>所有战利品暂存物领取完毕后，<b>「Retrieve Items」</b>按钮将变为<b>「Delete Tome of Heroism」（删除英雄之书）</b>按钮。</p>
+<p>玩家可点击该按钮（需二次确认）安全删除英雄之书，因为该书对其已无任何用途。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f28_xz22fjk-1.png" alt="官方配图 28：f28_img28" /><figcaption>官方配图 28 · f28_img28</figcaption></figure>
+<h2 id="sec9">Boss</h2>
+<h3>随从伤害与 *体型增大*（Minion Damage and *Increases In Size*）</h3>
+<p>现在，玩家及其宠物对<b>随从</b>（由 Boss 型生物召唤的生物）造成的任何伤害，都将计入玩家伤害追踪，从而触发绝大多数 Boss 类型的 <b>*体型增大*</b>机制（传说 Boss、迷你 Boss、Boss、Omni Boss、阵营 Boss），该机制会提升其生命值、伤害、战利品等。</p>
+<p>注：<i>体型增大</i>机制在 Omni Boss 战中也用于判定参与玩家总数，进而决定生成的精通链链接数量（因此也会受此改动影响）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f29_jo3uzq0.png" alt="官方配图 29：f29_img29" /><figcaption>官方配图 29 · f29_img29</figcaption></figure>
+<h3>[BossResults 菜单</h3>
+<p><b>[BossResults</b> 菜单现新增「Damage to Minions」（对随从伤害）分类，显示玩家及其宠物对 Boss 召唤生物（即随从）造成的全部伤害。</p>
+<p>Omni Boss 的 Boss 结果不再为各条链接分别显示独立页面，而是只显示整个副本的数据。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f30_izwxseg.png" alt="官方配图 30：f30_img30" /><figcaption>官方配图 30 · f30_img30</figcaption></figure>
+<p>由玩家召唤的 Boss 现在会显示召唤它的具体玩家以及公会缩写。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f31_aezesd0.png" alt="官方配图 31：f31_img31" /><figcaption>官方配图 31 · f31_img31</figcaption></figure>
+<h3>战利品数量（Loot Amounts）</h3>
+<p>各类 Boss 的基础金币价值（及相应的经验 / 战利品掉落）现调整如下：</p>
+<ul><li>传说 Boss（Lore Boss）：25,000（不变）</li><li>阵营 Boss（Faction Boss）：75,000（原为 50,000）</li><li>迷你 Boss（Mini Boss）：75,000（原为 40,000）</li><li>Boss：150,000（原为 100,000）</li><li>神龛 Boss（Shrine Boss）：150,000（原为 100,000）</li><li>Omni Boss：300,000（原为 200,000）</li></ul>
+<h3>战利品缩放（Loot Scaling）</h3>
+<p>所有 Boss 类型现在每有 1 名参与玩家，其金币价值（及相应的经验 / 战利品掉落）提高 <b>2%</b>［原为 1%］</p>
+<p>注：Boss 类型通过 <i>体型增大</i>触发次数来判定参与玩家数量。</p>
+<h2 id="sec10">传说之书（Lore Books）</h2>
+<p>传说之书系统已大幅精简，玩家不再需要将特定编号的书页与特定传说之书进行「配对」。</p>
+<p>玩家不再需要解码研究材料（Research Materials），而是可以直接将成叠的研究材料作为书页加入传说之书。</p>
+<p>玩家仍可继续使用已有的传说书页来填充传说之书，但书页现在<b>可堆叠</b>，且不再绑定特定书籍/页码（即可以加入任意书籍）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f32_xtqhkkv.png" alt="官方配图 32：f32_img32" /><figcaption>官方配图 32 · f32_img32</figcaption></figure>
+<p>向传说之书加入研究材料或传说书页时，将<b>自动按顺序</b>填满所需书页（例如加入 6 份研究材料或 6 张传说书页，会将前 6 页标记为「已发现」）。</p>
+<p>所有<b>新建</b>的传说之书在首次加入任意书页时，都会随机选定一种需要 <b>15 页</b>（研究材料或传说书页）才能完成的「书籍类型」。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f33_fsnyhch.png" alt="官方配图 33：f33_img33" /><figcaption>官方配图 33 · f33_img33</figcaption></figure>
+<h3>传说书页（Lore Pages）</h3>
+<p>已有传说书页现在可堆叠，不再有特定页码/书籍类型，且可像研究材料一样直接加入传说之书。</p>
+<p>由于研究材料不再能解码为传说书页，传说书页将随着时间推移<b>逐步被淘汰</b>。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f34_gyckunm.png" alt="官方配图 34：f34_img34" /><figcaption>官方配图 34 · f34_img34</figcaption></figure>
+<h3>传说书页宝典（Lore Page Tomes）</h3>
+<p>玩家不再能向传说书页宝典中加入传说书页。</p>
+<p>传说书页宝典不再能从成就奖励系统或普雷瓦利亚商贩处获得。</p>
+<h3>研究指南（Research Guides）</h3>
+<p>研究指南（此前用于帮助解码研究材料）不再可制作。</p>
+<h2 id="sec11">PvP 机制（PvP Mechanics）</h2>
+<h3>腿伤（Hamstring）</h3>
+<p><b>战斗腿伤（Battle Hamstring）</b>与<b>高级战斗腿伤（Greater Battle Hamstring）</b>已被移除。</p>
+<p>当玩家同时处于<b>腿伤状态</b>且带有 <b>PvP 脚本禁用标记</b>（因有组织的 PvP 活动或阵营行为而产生）时，无法使用<b>传送法术</b>或<b>冒险者绳索（Adventurer's Rope）</b>。</p>
+<h3>远程武器（Ranged Weapons）</h3>
+<p>PvP 中远程武器（弓箭 / 投掷 / 奥术）的<b>静止延迟不再随玩家敏捷（Dex）缩放</b>。</p>
+<p>PvP 中远程武器现在在开火前有<b>固定 0.5 秒的静止延迟</b>。</p>
+<p>但是，若玩家静止不足 <b>1.0 秒</b>即开火，PvP 中远程武器将受到 <b>-33% 伤害的移动伤害惩罚</b>。</p>
+<p>玩家的移动伤害惩罚将依据其<b>面板敏捷</b>线性递减：面板 25 敏捷时惩罚全量，面板 100 敏捷时惩罚归零。</p>
+<p>示例：几名玩家静止 0.73 秒后开弓——</p>
+<ul><li>面板 25 敏捷：33% 移动伤害惩罚</li><li>面板 50 敏捷：22% 移动伤害惩罚</li><li>面板 75 敏捷：11% 移动伤害惩罚</li><li>面板 100 敏捷：0% 移动伤害惩罚</li></ul>
+<h3>格挡（Parry）</h3>
+<p>PvP 中使用<b>盾牌</b>格挡，现在减免近战伤害为 <code>(50% + (25% × (防御者面板战术 / 100)))</code>［原为固定 75%］</p>
+<p>PvP 中仅使用<b>武器</b>格挡，现在减免近战伤害为 <b>50%</b>［不变］</p>
+<h2 id="sec12">阵营（Factions）</h2>
+<h3>参与阵营（Participate in Factions）</h3>
+<p>现在，玩家的整个 OutlandsID（所有账号）中<b>同一时间只能有 1 个角色</b>设为「参与阵营」。</p>
+<p>当玩家为某角色开启「参与阵营」时，其 OutlandsID 下所有其他角色（所有账号）的「参与阵营」将<b>自动关闭</b>。</p>
+<p>同一 OutlandsID 上再次开启「参与阵营」有 <b>24 小时冷却</b>。</p>
+<p>关闭「参与阵营」<b>无冷却</b>。</p>
+<p>若玩家在过去 5 分钟内使用 OutlandsID 下任意角色参与过任何形式的 PvP，则无论冷却如何，都无法更改「参与阵营」设置。</p>
+<p>补丁上线时，所有角色的「参与阵营」都将被设为关闭，玩家需要重新从公会菜单的阵营页面选择 1 个角色标记为「参与阵营」。</p>
+<h3>阵营地下城（Faction Dungeons）</h3>
+<p>玩家在阵营地下城内的<b>所有 PvM 加成</b>（包括宝典、精通链、Aspect、红线、PvM 技能加成等）现在均<b>失效</b>。</p>
+<h3>阵营 Boss（Faction Bosses）</h3>
+<p>阵营 Boss 死亡时，现在将依据触发 Boss <i>体型增大</i>的参与玩家数量，分发以下物品：</p>
+<ul><li>每 3 名玩家（向上取整）1 个 Aspect 凯旋碎片（Aspect Triumph Fragment）［不变］</li><li>每 15 名玩家（向上取整）1 条腐化精通链链接（Corrupted Mastery Chain Link）</li></ul>
+<h3>阵营银币（Faction Silver）</h3>
+<p>玩家现在每赚取 <b>30,000</b> 阵营银币可获得 1 个 Aspect 凯旋（此前为 40,000）。</p>
+<p>当前已超过 30,000 阵营银币门槛的玩家将自动补发 Aspect 凯旋，并相应扣减其剩余阵营银币。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f35_yuqwrnr.png" alt="官方配图 35：f35_img35" /><figcaption>官方配图 35 · f35_img35</figcaption></figure>
+<h3>阵营击杀（Faction Kills）</h3>
+<p>阵营击杀现在价值 <b>350</b> 阵营积分（此前为 250）</p>
+<p>升级阵营击杀现在价值 <b>750</b> 阵营积分（此前为 500）</p>
+<p>旗手击杀现在价值 <b>1000</b> 阵营积分（此前为 750）</p>
+<h2 id="sec13">PvP 活动（PvP Events）</h2>
+<h3>尸体溪争夺（Corpse Creek Contest）</h3>
+<p>玩家击杀现在价值 <b>80</b> 团队积分（此前为 60）</p>
+<p>玩家击杀现在价值 <b>80</b> 个人积分（此前为 60）</p>
+<p>公会人数上限 / 参与惩罚：只有当某个公会<b>20 名或以上</b>玩家参与活动时，该公会才会受到参与惩罚（此前为 10 名）</p>
+<h3>地下城闪击点（Dungeon Flashpoint）</h3>
+<p>玩家击杀现在价值 <b>80</b> 团队积分（此前为 60）</p>
+<p>玩家击杀现在价值 <b>80</b> 个人积分（此前为 60）</p>
+<p>公会人数上限 / 参与惩罚：只有当某个公会<b>20 名或以上</b>玩家参与活动时，该公会才会受到参与惩罚（此前为 10 名）</p>
+<h3>城镇争夺（Town Struggles）</h3>
+<p>玩家击杀现在价值 <b>40</b> 团队积分（此前为 20）</p>
+<p>玩家击杀现在价值 <b>40</b> 个人积分（此前为 20）</p>
+<h3>冥界裂隙（Stygian Rifts）</h3>
+<p>玩家击杀现在价值 <b>300</b> 积分（此前为 200）</p>
+<h2 id="sec14">新色调（New Hues）</h2>
+<p>我们的战利品池新增了多种色调，覆盖全部 4 个色域：金属（Metallic）、暗色（Dark）、粉状（Powder）与亮泽（Lustrous）。</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f36_vcv3aas.png" alt="官方配图 36：f36_img36" /><figcaption>官方配图 36 · f36_img36</figcaption></figure>
+<p>金属茄紫（Metallic Aubergine，4246）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f37_zvyxunf.jpg" alt="官方配图 37：f37_img37" /><figcaption>官方配图 37 · f37_img37</figcaption></figure>
+<p>金属铋色（Metallic Bismuth，4247）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f38_3tepjrz.png" alt="官方配图 38：f38_img38" /><figcaption>官方配图 38 · f38_img38</figcaption></figure>
+<p>金属钴蓝（Metallic Cobalt，4248）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f39_tmb37vq.png" alt="官方配图 39：f39_img39" /><figcaption>官方配图 39 · f39_img39</figcaption></figure>
+<p>金属马鞭草（Metallic Verbena，4250）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f40_lhj6r3a.png" alt="官方配图 40：f40_img40" /><figcaption>官方配图 40 · f40_img40</figcaption></figure>
+<p>暗硫磺（Dark Sulfur，4240）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f41_kot1b5j.png" alt="官方配图 41：f41_img41" /><figcaption>官方配图 41 · f41_img41</figcaption></figure>
+<p>暗桑葚（Dark Mulberry，4241）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f42_se9s8il.png" alt="官方配图 42：f42_img42" /><figcaption>官方配图 42 · f42_img42</figcaption></figure>
+<p>暗苔藓（Dark Moss，4245）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f43_souhrcm.png" alt="官方配图 43：f43_img43" /><figcaption>官方配图 43 · f43_img43</figcaption></figure>
+<p>粉红椒（Powder Paprika，4251）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f44_ogenrh7.png" alt="官方配图 44：f44_img44" /><figcaption>官方配图 44 · f44_img44</figcaption></figure>
+<p>粉黄褐（Powder Fawn，4252）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f45_wcd1pjs.png" alt="官方配图 45：f45_img45" /><figcaption>官方配图 45 · f45_img45</figcaption></figure>
+<p>粉杜鹃（Powder Azalea，4253）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f46_rhblxal.png" alt="官方配图 46：f46_img46" /><figcaption>官方配图 46 · f46_img46</figcaption></figure>
+<p>亮泽樱色（Lustrous Sakura，4257）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f47_famcu8k.png" alt="官方配图 47：f47_img47" /><figcaption>官方配图 47 · f47_img47</figcaption></figure>
+<p>亮泽卡其（Lustrous Khaki，4258）</p>
+<figure class="patch-figure"><img loading="lazy" src="../data/images/patch/fireice2026/f48_hltzvsv.png" alt="官方配图 48：f48_img48" /><figcaption>官方配图 48 · f48_img48</figcaption></figure>
+<p>亮泽群青（Lustrous Ultramarine，4259）</p>
+<footer>
+  <div>收集整理：Snowman Liang ｜ 如发现错误请联系整理者：QQ16873486 ｜ 更新日期：2026年12月13日</div>
+</footer>
+<audio id="bgm" loop preload="auto" src="../assets/music/buccaneers-den.mp3"></audio>
+<div class="bgm-ctrl" id="bgmCtrl">
+  <button class="bgm-toggle" id="bgmToggle" aria-label="播放/暂停背景音乐" title="播放/暂停：Buccaneer's Den">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <button class="bgm-mute" id="bgmMute" aria-label="静音/取消静音" title="静音">
+    <svg class="icon-sound" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16 8a4 4 0 010 8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18.5 5.5a8 8 0 010 13" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <svg class="icon-muted" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16 9l5 5M21 9l-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </button>
+  <input type="range" class="bgm-vol" id="bgmVol" min="0" max="1" step="0.01" value="0.5" aria-label="音量">
+</div>
+<script>
+(function(){
+  var KEY_P='uo_bgm_playing', KEY_M='uo_bgm_muted', KEY_V='uo_bgm_vol', KEY_T='uo_bgm_time';
+  var bgm=document.getElementById('bgm');
+  var toggle=document.getElementById('bgmToggle');
+  var mute=document.getElementById('bgmMute');
+  var vol=document.getElementById('bgmVol');
+  var playing=false;
+  function setPlaying(p){playing=p;toggle.classList.toggle('playing',p);}
+  var v=parseFloat(localStorage.getItem(KEY_V)); if(isNaN(v))v=0.5;
+  bgm.volume=v; vol.value=v;
+  var muted=localStorage.getItem(KEY_M)==='1';
+  bgm.muted=muted; mute.classList.toggle('muted',muted);
+  var intendPlay=localStorage.getItem(KEY_P)==='1';
+  function saveTime(){ try{localStorage.setItem(KEY_T,String(bgm.currentTime||0));}catch(e){} }
+  bgm.addEventListener('timeupdate',saveTime);
+  window.addEventListener('pagehide',saveTime);
+  function startFrom(t){
+    if(t>0 && isFinite(t)){ try{bgm.currentTime=t;}catch(e){} }
+    bgm.play().then(function(){setPlaying(true);}).catch(function(){});
+  }
+  if(intendPlay){
+    var t=parseFloat(localStorage.getItem(KEY_T))||0;
+    if(bgm.readyState>=1){ startFrom(t); }
+    else { bgm.addEventListener('loadedmetadata',function(){startFrom(t);},{once:true}); }
+  }
+  toggle.addEventListener('click',function(){
+    if(playing){bgm.pause();localStorage.setItem(KEY_P,'0');setPlaying(false);}
+    else{bgm.play().then(function(){localStorage.setItem(KEY_P,'1');setPlaying(true);}).catch(function(){});}
+  });
+  bgm.addEventListener('play',function(){setPlaying(true);localStorage.setItem(KEY_P,'1');});
+  mute.addEventListener('click',function(){
+    bgm.muted=!bgm.muted;
+    mute.classList.toggle('muted',bgm.muted);
+    localStorage.setItem(KEY_M,bgm.muted?'1':'0');
+  });
+  vol.addEventListener('input',function(){
+    var val=parseFloat(vol.value);
+    bgm.volume=val;
+    localStorage.setItem(KEY_V,String(val));
+    if(val>0 && bgm.muted){bgm.muted=false;mute.classList.remove('muted');localStorage.setItem(KEY_M,'0');}
+  });
+})();
+</script>
+</body>
+</html>
