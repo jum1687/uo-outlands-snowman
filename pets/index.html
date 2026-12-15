@@ -15,10 +15,6 @@
   <a href="../elements/index.html">元素精通</a>
   <a href="../mastery/index.html">精通链</a>
   <a href="../commands/index.html">命令大全</a>
-  <a href="../modifiers.html">装备属性</a>
-  <a href="../poison.html">用毒 Poison</a>
-  <a href="../treasure-maps.html">藏宝图与资源图</a>
-  <a href="../razor/index.html">Razor 脚本</a>
   <div class="nav-dropdown">
     <a href="../codex/index.html">宝典图鉴</a>
     <div class="nav-menu">
@@ -99,7 +95,7 @@
   </div>
   <div class="count-hint" id="cnt"></div>
   <table class="pet-table">
-    <thead><tr><th>名称</th><th class="sortable" data-sort="taming" id="th-taming">最低驯服 ▼</th><th>类型</th><th>战斗</th><th>栏位</th><th class="sortable" data-sort="dmg" id="th-dmg">基础伤害 ▼</th><th>攻击速度</th><th title="按 驯兽/驯兽知识 均 =120 计算：有效技能120 − 最低驯服（Δ 上限70），伤害加成 40%×Δ/70（上限+40%）">Underdog 加成 <span class="val-en">伤害</span></th><th>特殊技能</th></tr></thead>
+    <thead><tr><th>名称</th><th class="sortable" data-sort="taming" id="th-taming">最低驯服 ▼</th><th>类型</th><th>战斗</th><th>栏位</th><th class="sortable" data-sort="dmg" id="th-dmg">基础伤害 ▼</th><th>攻击速度</th><th title="按 驯兽/驯兽知识 均 =120 计算：有效技能120 − 最低驯服（Δ 上限70），伤害加成 40%×Δ/70（上限+40%）">Underdog 加成 <span class="val-en">伤害</span></th><th>特殊技能</th><th class="sortable" data-sort="dungeon" id="th-dungeon">所属地城 ▼</th></tr></thead>
     <tbody id="tbody">
 <tr>
 <td data-label="名称"><a href="sinewseeker.html">Sinewseeker</a></td>
@@ -111,6 +107,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="backstab,bleed,buff"><span class="dbadge db-bleed">流血</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bloodskipper.html">Bloodskipper</a></td>
@@ -122,6 +119,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="lemura.html">Lemura</a></td>
@@ -133,6 +131,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="smoke-faerie-dragon.html">Smoke Faerie Dragon</a></td>
@@ -144,6 +143,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,backstab,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="black-cat.html">Black Cat</a></td>
@@ -155,6 +155,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fiery-leaper.html">Fiery Leaper</a></td>
@@ -166,6 +167,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="shadow-minion.html">Shadow Minion</a></td>
@@ -177,6 +179,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="weaken"><span class="dbadge db-weaken">虚弱</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sandstalker.html">Sandstalker</a></td>
@@ -188,6 +191,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="backstab,buff"><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bloodworm.html">Bloodworm</a></td>
@@ -199,6 +203,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="frigid-hornbeast.html">Frigid Hornbeast</a></td>
@@ -210,6 +215,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,buff,frost"><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="brasshopper.html">Brasshopper</a></td>
@@ -221,6 +227,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="cripple"><span class="dbadge db-cripple">残废</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="harvestman.html">Harvestman</a></td>
@@ -232,6 +239,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="bleed,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="corrupted-hornbeast.html">Corrupted Hornbeast</a></td>
@@ -243,6 +251,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,buff,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blightmare.html">Blightmare</a></td>
@@ -254,6 +263,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="entozoon.html">Entozoon</a></td>
@@ -265,6 +275,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-dragon.html">Blood Dragon</a></td>
@@ -276,6 +287,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,bleed"><span class="dbadge db-bleed">流血</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-gorger.html">Blood Gorger</a></td>
@@ -287,6 +299,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="bleed,hamstring,hinder,web"><span class="dbadge db-bleed">流血</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="decaying-dragon.html">Decaying Dragon</a></td>
@@ -298,6 +311,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,bleed"><span class="dbadge db-bleed">流血</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-blood-purger.html">Giant Blood Purger</a></td>
@@ -309,6 +323,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="white-wyrm.html">White Wyrm</a></td>
@@ -320,6 +335,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,frost"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="boreal-wyrm.html">Boreal Wyrm</a></td>
@@ -331,6 +347,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,frost"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="searing-bullvore.html">Searing Bullvore</a></td>
@@ -342,6 +359,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-crystal-beetle.html">Colossal Crystal Beetle</a></td>
@@ -353,6 +371,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-spitting-viper.html">Colossal Spitting Viper</a></td>
@@ -364,6 +383,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-swamp-beetle.html">Colossal Swamp Beetle</a></td>
@@ -375,6 +395,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sword-spider.html">Sword Spider</a></td>
@@ -386,6 +407,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,bleed,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-bleed">流血</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="smoke-dragon.html">Smoke Dragon</a></td>
@@ -397,6 +419,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,backstab,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="ruby-wyrm.html">Ruby Wyrm</a></td>
@@ -408,6 +431,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="azure-wyrm.html">Azure Wyrm</a></td>
@@ -419,6 +443,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sun-wyrm.html">Sun Wyrm</a></td>
@@ -430,6 +455,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-pincer-crab.html">Colossal Pincer Crab</a></td>
@@ -441,6 +467,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,web"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="barbed-prowler.html">Barbed Prowler</a></td>
@@ -452,6 +479,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,bleed,buff"><span class="dbadge db-bleed">流血</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-black-widow.html">Colossal Black Widow</a></td>
@@ -463,6 +491,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="disease,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-disease">疾病</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="otyugh.html">Otyugh</a></td>
@@ -474,6 +503,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe"><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bogyugh.html">Bogyugh</a></td>
@@ -485,6 +515,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-dung-beetle.html">Colossal Dung Beetle</a></td>
@@ -496,6 +527,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="gargantua-spider.html">Gargantua Spider</a></td>
@@ -507,6 +539,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="hamstring,hinder,poison_skill,weaken"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-weaken">虚弱</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="shadow-prowler.html">Shadow Prowler</a></td>
@@ -518,6 +551,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-trapdoor-spider.html">Colossal Trapdoor Spider</a></td>
@@ -529,6 +563,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="backstab,buff,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="phoenix.html">Phoenix</a></td>
@@ -540,6 +575,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,buff,fire"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-blazing-beetle.html">Colossal Blazing Beetle</a></td>
@@ -551,6 +587,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fortress-beetle.html">Fortress Beetle</a></td>
@@ -562,6 +599,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="darkscale.html">Darkscale</a></td>
@@ -573,6 +611,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,buff,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="tidal-krait.html">Tidal Krait</a></td>
@@ -584,6 +623,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,poison_skill,web"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-huntsman.html">Colossal Huntsman</a></td>
@@ -595,6 +635,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-strider.html">Colossal Strider</a></td>
@@ -606,6 +647,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe"><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sunscale.html">Sunscale</a></td>
@@ -617,6 +659,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-boa.html">Colossal Boa</a></td>
@@ -628,6 +671,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,poison_skill,web"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bird-of-paradise.html">Bird of Paradise</a></td>
@@ -639,6 +683,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,curse,weaken"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-weaken">虚弱</span><span class="dbadge db-curse">诅咒</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="basilisk.html">Basilisk</a></td>
@@ -650,6 +695,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="jade-scorpion.html">Jade Scorpion</a></td>
@@ -661,6 +707,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="buff,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="jade-androsphinx.html">Jade Androsphinx</a></td>
@@ -672,6 +719,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="spectraldile.html">Spectraldile</a></td>
@@ -683,6 +731,43 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
 <td data-label="特殊技能" data-debuff="armor_break,buff,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="colossal-firebite-spider.html">Colossal Firebite Spider</a></td>
+<td data-label="最低驯服" data-taming="120">120</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="4">4</td>
+<td data-label="基础伤害" data-dmg="64-84">64–84</td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
+<td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="melting-pot.html">Melting Pot</a></td>
+<td data-label="最低驯服" data-taming="120">120</td>
+<td data-label="类型" data-class="Tank">坦克<span class="val-en">Tank</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="4">4</td>
+<td data-label="基础伤害" data-dmg="32-52">32–52</td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
+<td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="savage-balewing.html">Savage Balewing</a></td>
+<td data-label="最低驯服" data-taming="120">120</td>
+<td data-label="类型" data-class="Attack">攻击<span class="val-en">Attack</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="3">3</td>
+<td data-label="基础伤害" data-dmg="42-58">42–58</td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="0.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服120（Δ上限70），伤害加成 40%×Δ/70（上限+40%）">0%</td>
+<td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-hunter.html">Blood Hunter</a></td>
@@ -694,6 +779,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sand-muck.html">Sand Muck</a></td>
@@ -705,6 +791,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-mephit.html">Blood Mephit</a></td>
@@ -716,6 +803,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="earth-mephit.html">Earth Mephit</a></td>
@@ -727,6 +815,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="eldritch-mephit.html">Eldritch Mephit</a></td>
@@ -738,6 +827,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,curse"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-curse">诅咒</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fire-mephit.html">Fire Mephit</a></td>
@@ -749,6 +839,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,fire"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="frost-mephit.html">Frost Mephit</a></td>
@@ -760,6 +851,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,frost"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="poison-mephit.html">Poison Mephit</a></td>
@@ -771,6 +863,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="poison"><span class="dbadge db-poison">中毒</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="gravebug.html">Gravebug</a></td>
@@ -782,6 +875,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="ShadowspireCathedral">影尖大教堂<span class="val-en">ShadowspireCathedral</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="incubus.html">Incubus</a></td>
@@ -792,7 +886,8 @@
 <td data-label="基础伤害" data-dmg="12-15"><span class="dmg-up">12–15</span><span class="dmg-base">12–15</span></td>
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
-<td data-label="特殊技能" data-debuff="hamstring,hinder"><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="特殊技能" data-debuff="curse,hamstring,hinder"><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-curse">诅咒</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-serpent.html">Blood Serpent</a></td>
@@ -804,6 +899,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="savage-primordial.html">Savage Primordial</a></td>
@@ -815,6 +911,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="radiant-burrowbug.html">Radiant Burrowbug</a></td>
@@ -826,6 +923,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="biolumen-shellpod.html">Biolumen Shellpod</a></td>
@@ -837,6 +935,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="lighthouse-shellpod.html">Lighthouse Shellpod</a></td>
@@ -848,6 +947,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bonehorn.html">Bonehorn</a></td>
@@ -859,6 +959,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,bleed"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="goretusk.html">Goretusk</a></td>
@@ -870,6 +971,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,bleed,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-bleed">流血</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-frost-scorpion.html">Colossal Frost Scorpion</a></td>
@@ -881,6 +983,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="frost,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="swamp-dragon.html">Swamp Dragon</a></td>
@@ -892,6 +995,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill,web"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="volt-wisp.html">Volt Wisp</a></td>
@@ -903,6 +1007,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,buff,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="earth-dragon.html">Earth Dragon</a></td>
@@ -914,6 +1019,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="eldritch-dragon.html">Eldritch Dragon</a></td>
@@ -925,6 +1031,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="buff,curse"><span class="dbadge db-curse">诅咒</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="ember-dragon.html">Ember Dragon</a></td>
@@ -936,6 +1043,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="temple-guardian.html">Temple Guardian</a></td>
@@ -947,6 +1055,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff"><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-sandroach.html">Colossal Sandroach</a></td>
@@ -958,6 +1067,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="drowned-dragon.html">Drowned Dragon</a></td>
@@ -969,6 +1079,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,cripple"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-cripple">残废</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="firebite-cobra.html">Firebite Cobra</a></td>
@@ -980,6 +1091,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="firebite-scorpion.html">Firebite Scorpion</a></td>
@@ -991,6 +1103,31 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="giant-firebite-spider.html">Giant Firebite Spider</a></td>
+<td data-label="最低驯服" data-taming="115">115</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="2">2</td>
+<td data-label="基础伤害" data-dmg="33-37"><span class="dmg-up">33–37</span><span class="dmg-base">32–36</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
+<td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="greater-tundra-manticore.html">Greater Tundra Manticore</a></td>
+<td data-label="最低驯服" data-taming="115">115</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="4">4</td>
+<td data-label="基础伤害" data-dmg="62-82"><span class="dmg-up">62–82</span><span class="dmg-base">60–80</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="2.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服115（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+2.9%</span></td>
+<td data-label="特殊技能" data-debuff="frost,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-minion.html">Aegis Minion</a></td>
@@ -1002,6 +1139,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-leech.html">Aegis Leech</a></td>
@@ -1013,6 +1151,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,buff"><span class="dbadge db-bleed">流血</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="boreal-faerie-wyrm.html">Boreal Faerie Wyrm</a></td>
@@ -1024,6 +1163,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,frost"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sphinx.html">Sphinx</a></td>
@@ -1035,6 +1175,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cryptwing.html">Cryptwing</a></td>
@@ -1046,6 +1187,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,buff"><span class="dbadge db-bleed">流血</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="void-slime.html">Void Slime</a></td>
@@ -1057,6 +1199,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="oozing-noughtilus.html">Oozing Noughtilus</a></td>
@@ -1068,6 +1211,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="singing-noughtilus.html">Singing Noughtilus</a></td>
@@ -1079,6 +1223,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-scorpion.html">Blood Scorpion</a></td>
@@ -1090,6 +1235,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-drake.html">Blood Drake</a></td>
@@ -1101,6 +1247,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,bleed"><span class="dbadge db-bleed">流血</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-courser.html">Blood Courser</a></td>
@@ -1112,6 +1259,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-purger.html">Blood Purger</a></td>
@@ -1123,6 +1271,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="white-wyrmling.html">White Wyrmling</a></td>
@@ -1134,6 +1283,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,frost"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-crystal-beetle.html">Giant Crystal Beetle</a></td>
@@ -1145,6 +1295,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-locust.html">Giant Locust</a></td>
@@ -1156,6 +1307,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,cripple"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-cripple">残废</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-spitting-viper.html">Giant Spitting Viper</a></td>
@@ -1167,6 +1319,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-swamp-beetle.html">Giant Swamp Beetle</a></td>
@@ -1178,6 +1331,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="glowworm.html">Glowworm</a></td>
@@ -1189,6 +1343,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="cripple"><span class="dbadge db-cripple">残废</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="smoke-drake.html">Smoke Drake</a></td>
@@ -1200,6 +1355,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,backstab,buff"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="ruby-wyrmling.html">Ruby Wyrmling</a></td>
@@ -1211,6 +1367,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="azure-wyrmling.html">Azure Wyrmling</a></td>
@@ -1222,6 +1379,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sun-wyrmling.html">Sun Wyrmling</a></td>
@@ -1233,6 +1391,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break"><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="corpse-purger.html">Corpse Purger</a></td>
@@ -1244,6 +1403,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="nightstalker.html">Nightstalker</a></td>
@@ -1255,6 +1415,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,backstab,buff"><span class="dbadge db-aoe">AOE</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-pincer-crab.html">Giant Pincer Crab</a></td>
@@ -1266,6 +1427,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,web"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="warpig.html">Warpig</a></td>
@@ -1277,6 +1439,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="air-dragon.html">Air Dragon</a></td>
@@ -1288,6 +1451,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="weaken"><span class="dbadge db-weaken">虚弱</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cave-gorger.html">Cave Gorger</a></td>
@@ -1299,6 +1463,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="hamstring,hinder,poison_skill,web"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-black-widow.html">Giant Black Widow</a></td>
@@ -1310,6 +1475,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="disease,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-disease">疾病</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bonfire-wisp.html">Bonfire Wisp</a></td>
@@ -1321,6 +1487,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,buff,fire"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="dusk-dragon.html">Dusk Dragon</a></td>
@@ -1332,6 +1499,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,weaken"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-weaken">虚弱</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-searing-scorpion.html">Colossal Searing Scorpion</a></td>
@@ -1343,6 +1511,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="fire,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="water-dragon.html">Water Dragon</a></td>
@@ -1354,6 +1523,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,cripple"><span class="dbadge db-cripple">残废</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-strider.html">Giant Strider</a></td>
@@ -1365,6 +1535,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="aoe"><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="brood-beetle.html">Brood Beetle</a></td>
@@ -1376,6 +1547,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="pocket-beetle.html">Pocket Beetle</a></td>
@@ -1387,6 +1559,43 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="balewing.html">Balewing</a></td>
+<td data-label="最低驯服" data-taming="110">110</td>
+<td data-label="类型" data-class="Attack">攻击<span class="val-en">Attack</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="2">2</td>
+<td data-label="基础伤害" data-dmg="32-38"><span class="dmg-up">32–38</span><span class="dmg-base">30–36</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
+<td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="firebite-spider.html">Firebite Spider</a></td>
+<td data-label="最低驯服" data-taming="110">110</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="1">1</td>
+<td data-label="基础伤害" data-dmg="13-17"><span class="dmg-up">13–17</span><span class="dmg-base">12–16</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
+<td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="polar-lindworm.html">Polar Lindworm</a></td>
+<td data-label="最低驯服" data-taming="110">110</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="3">3</td>
+<td data-label="基础伤害" data-dmg="47-59"><span class="dmg-up">47–59</span><span class="dmg-base">44–56</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="5.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服110（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+5.7%</span></td>
+<td data-label="特殊技能" data-debuff="frost"><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-whelp.html">Aegis Whelp</a></td>
@@ -1398,6 +1607,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-asp.html">Aegis Asp</a></td>
@@ -1409,6 +1619,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="buff,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-sandroach.html">Giant Sandroach</a></td>
@@ -1420,6 +1631,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="dungeon-nest-crab.html">Dungeon-Nest Crab</a></td>
@@ -1431,6 +1643,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="aoe"><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="acarid.html">Acarid</a></td>
@@ -1442,6 +1655,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="swamp-drake.html">Swamp Drake</a></td>
@@ -1453,6 +1667,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill,web"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-web">缠绕</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="jungle-mantis.html">Jungle Mantis</a></td>
@@ -1464,6 +1679,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="ankheg.html">Ankheg</a></td>
@@ -1475,6 +1691,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="earth-drake.html">Earth Drake</a></td>
@@ -1486,6 +1703,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="eldritch-drake.html">Eldritch Drake</a></td>
@@ -1497,6 +1715,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="buff,curse"><span class="dbadge db-curse">诅咒</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="ember-drake.html">Ember Drake</a></td>
@@ -1508,6 +1727,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="arboreal-wisp.html">Arboreal Wisp</a></td>
@@ -1519,6 +1739,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,buff"><span class="dbadge db-bleed">流血</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="wyvern.html">Wyvern</a></td>
@@ -1530,6 +1751,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="manticore.html">Manticore</a></td>
@@ -1541,6 +1763,19 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-armor_break">破甲</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="winterbone.html">Winterbone</a></td>
+<td data-label="最低驯服" data-taming="105">105</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="2">2</td>
+<td data-label="基础伤害" data-dmg="41-48"><span class="dmg-up">41–48</span><span class="dmg-base">38–44</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="8.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服105（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+8.6%</span></td>
+<td data-label="特殊技能" data-debuff="aoe,armor_break,bleed,frost"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-bleed">流血</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-imp.html">Aegis Imp</a></td>
@@ -1552,6 +1787,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-scorpion.html">Aegis Scorpion</a></td>
@@ -1563,6 +1799,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="rime-guar.html">Rime Guar</a></td>
@@ -1574,6 +1811,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="frost"><span class="dbadge db-frost">冰霜易伤</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="snowdrift.html">Snowdrift</a></td>
@@ -1585,6 +1823,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff,frost"><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="spitting-viper.html">Spitting Viper</a></td>
@@ -1596,6 +1835,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="poison,poison_skill"><span class="dbadge db-poison">中毒</span><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="army-ant.html">Army Ant</a></td>
@@ -1607,6 +1847,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,cripple"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-cripple">残废</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="komodo.html">Komodo</a></td>
@@ -1618,6 +1859,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="shade-wolf.html">Shade Wolf</a></td>
@@ -1629,6 +1871,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff"><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aquamarine-smallshell.html">Aquamarine Smallshell</a></td>
@@ -1640,6 +1883,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,cripple"><span class="dbadge db-cripple">残废</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="ruby-smallshell.html">Ruby Smallshell</a></td>
@@ -1651,6 +1895,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="TidalTomb">潮汐墓穴<span class="val-en">TidalTomb</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bloodwolf.html">Bloodwolf</a></td>
@@ -1662,6 +1907,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,bleed"><span class="dbadge db-bleed">流血</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="air-drake.html">Air Drake</a></td>
@@ -1673,6 +1919,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="weaken"><span class="dbadge db-weaken">虚弱</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="black-widow.html">Black Widow</a></td>
@@ -1684,6 +1931,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="disease,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-disease">疾病</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-chameleon.html">Giant Chameleon</a></td>
@@ -1695,6 +1943,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff"><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="KraulHive">克拉尔巢穴<span class="val-en">KraulHive</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="dusk-drake.html">Dusk Drake</a></td>
@@ -1706,6 +1955,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break,weaken"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-weaken">虚弱</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="nightmare.html">Nightmare</a></td>
@@ -1717,6 +1967,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,fire"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="tidal-mantis.html">Tidal Mantis</a></td>
@@ -1728,6 +1979,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,cripple"><span class="dbadge db-bleed">流血</span><span class="dbadge db-cripple">残废</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="water-drake.html">Water Drake</a></td>
@@ -1739,6 +1991,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,cripple"><span class="dbadge db-cripple">残废</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="reef-serpent.html">Reef Serpent</a></td>
@@ -1750,6 +2003,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="devourer-beetle.html">Devourer Beetle</a></td>
@@ -1761,6 +2015,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="arctic-bullvore.html">Arctic Bullvore</a></td>
@@ -1772,6 +2027,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,frost"><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-poison-dart-frog.html">Colossal Poison Dart Frog</a></td>
@@ -1783,6 +2039,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fire-crawler.html">Fire Crawler</a></td>
@@ -1794,6 +2051,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,fire,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="skeletal-dragon.html">Skeletal Dragon</a></td>
@@ -1805,6 +2063,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,armor_break"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="wisp.html">Wisp</a></td>
@@ -1816,6 +2075,19 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
+</tr>
+<tr>
+<td data-label="名称"><a href="frost-spider.html">Frost Spider</a></td>
+<td data-label="最低驯服" data-taming="100">100</td>
+<td data-label="类型" data-class="Utility">辅助<span class="val-en">Utility</span></td>
+<td data-label="战斗" data-combat="Melee">近战<span class="val-en">Melee</span></td>
+<td data-label="栏位" data-slots="2">2</td>
+<td data-label="基础伤害" data-dmg="40-47"><span class="dmg-up">40–47</span><span class="dmg-base">36–42</span></td>
+<td data-label="攻击速度" data-speed="None">—</td>
+<td data-label="Underdog 加成" data-underdog="11.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服100（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+11.4%</span></td>
+<td data-label="特殊技能" data-debuff="frost,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="molten-mongbat.html">Molten Mongbat</a></td>
@@ -1827,6 +2099,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="14.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服95（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+14.3%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="frenzied-ostard.html">Frenzied Ostard</a></td>
@@ -1838,6 +2111,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="14.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服95（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+14.3%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-trapdoor-spider.html">Giant Trapdoor Spider</a></td>
@@ -1849,6 +2123,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="14.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服95（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+14.3%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="wyvern-hatchling.html">Wyvern Hatchling</a></td>
@@ -1860,6 +2135,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="14.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服95（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+14.3%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="dragon.html">Dragon</a></td>
@@ -1871,6 +2147,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="14.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服95（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+14.3%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="skulker.html">Skulker</a></td>
@@ -1882,6 +2159,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fire-minion.html">Fire Minion</a></td>
@@ -1893,6 +2171,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,fire"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="stinger.html">Stinger</a></td>
@@ -1904,6 +2183,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="husk-crab.html">Husk Crab</a></td>
@@ -1915,6 +2195,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="vampire-bat.html">Vampire Bat</a></td>
@@ -1926,6 +2207,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-poison-dart-frog.html">Giant Poison Dart Frog</a></td>
@@ -1937,6 +2219,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="buff,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="hellhound.html">Hellhound</a></td>
@@ -1948,6 +2231,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="flame-purger.html">Flame Purger</a></td>
@@ -1959,6 +2243,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sand-crawler.html">Sand Crawler</a></td>
@@ -1970,6 +2255,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="17.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服90（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+17.1%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="blood-ape.html">Blood Ape</a></td>
@@ -1981,6 +2267,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="20.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服85（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+20.0%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="dragon-whelp.html">Dragon Whelp</a></td>
@@ -1992,6 +2279,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="20.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服85（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+20.0%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="tundra-ostard.html">Tundra Ostard</a></td>
@@ -2003,6 +2291,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="20.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服85（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+20.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sabeartooth.html">Sabeartooth</a></td>
@@ -2014,6 +2303,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="20.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服85（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+20.0%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,frost"><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="anaconda.html">Anaconda</a></td>
@@ -2025,6 +2315,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="20.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服85（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+20.0%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="drake.html">Drake</a></td>
@@ -2036,6 +2327,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="20.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服85（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+20.0%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="wolfhound.html">Wolfhound</a></td>
@@ -2047,6 +2339,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,buff"><span class="dbadge db-aoe">AOE</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="searing-imp.html">Searing Imp</a></td>
@@ -2058,6 +2351,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,fire"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="devilbat.html">Devilbat</a></td>
@@ -2069,6 +2363,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,weaken"><span class="dbadge db-bleed">流血</span><span class="dbadge db-weaken">虚弱</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="antlion.html">Antlion</a></td>
@@ -2080,6 +2375,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe"><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="adder.html">Adder</a></td>
@@ -2091,6 +2387,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bullvore.html">Bullvore</a></td>
@@ -2102,6 +2399,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="aoe"><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="deep-crawler.html">Deep Crawler</a></td>
@@ -2113,6 +2411,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="22.9" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服80（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+22.9%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-slime.html">Aegis Slime</a></td>
@@ -2124,6 +2423,7 @@
 <td data-label="攻击速度" data-speed="VerySlow">极慢<span class="val-en">VerySlow</span></td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="trapdoor-spider.html">Trapdoor Spider</a></td>
@@ -2135,6 +2435,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff,hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="drake-whelp.html">Drake Whelp</a></td>
@@ -2146,6 +2447,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="chameleon.html">Chameleon</a></td>
@@ -2157,6 +2459,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff"><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="forest-ostard.html">Forest Ostard</a></td>
@@ -2168,6 +2471,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-swamp-slug.html">Colossal Swamp Slug</a></td>
@@ -2179,6 +2483,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fire-beetle.html">Fire Beetle</a></td>
@@ -2190,6 +2495,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="25.7" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服75（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+25.7%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="asp.html">Asp</a></td>
@@ -2201,6 +2507,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="28.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服70（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+28.6%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cave-bat.html">Cave Bat</a></td>
@@ -2212,6 +2519,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="28.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服70（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+28.6%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="minion.html">Minion</a></td>
@@ -2223,6 +2531,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="28.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服70（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+28.6%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="searing-mantis.html">Searing Mantis</a></td>
@@ -2234,6 +2543,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="28.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服70（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+28.6%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="scarab.html">Scarab</a></td>
@@ -2245,6 +2555,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="28.6" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服70（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+28.6%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-mongbat.html">Aegis Mongbat</a></td>
@@ -2256,6 +2567,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="winter-wolf.html">Winter Wolf</a></td>
@@ -2267,6 +2579,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff,frost"><span class="dbadge db-frost">冰霜易伤</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Cavernam">卡弗纳姆<span class="val-en">Cavernam</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="jaguar.html">Jaguar</a></td>
@@ -2278,6 +2591,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="backstab,buff"><span class="dbadge db-backstab">背刺</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-swamp-slug.html">Giant Swamp Slug</a></td>
@@ -2289,6 +2603,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="searing-lizard.html">Searing Lizard</a></td>
@@ -2300,6 +2615,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,fire,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-fire">火系</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="desert-ostard.html">Desert Ostard</a></td>
@@ -2311,6 +2627,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="embear.html">Embear</a></td>
@@ -2322,6 +2639,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="aoe,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-aoe">AOE</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-scorpion.html">Giant Scorpion</a></td>
@@ -2333,6 +2651,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="carrion-beetle.html">Carrion Beetle</a></td>
@@ -2344,6 +2663,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="31.4" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服65（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+31.4%</span></td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="silverback.html">Silverback</a></td>
@@ -2355,6 +2675,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fire-salamander.html">Fire Salamander</a></td>
@@ -2366,6 +2687,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="buff,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cave-bear.html">Cave Bear</a></td>
@@ -2377,6 +2699,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="primordial.html">Primordial</a></td>
@@ -2388,6 +2711,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="monitor.html">Monitor</a></td>
@@ -2399,6 +2723,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="fire-ant.html">Fire Ant</a></td>
@@ -2410,6 +2735,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="fire"><span class="dbadge db-fire">火系</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="imp.html">Imp</a></td>
@@ -2421,6 +2747,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-spider.html">Giant Spider</a></td>
@@ -2432,6 +2759,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="34.3" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服60（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+34.3%</span></td>
 <td data-label="特殊技能" data-debuff="hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="aegis-rat.html">Aegis Rat</a></td>
@@ -2443,6 +2771,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="buff,disease"><span class="dbadge db-disease">疾病</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="AegisKeep">埃吉斯要塞<span class="val-en">AegisKeep</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="swamp-spider.html">Swamp Spider</a></td>
@@ -2454,6 +2783,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="hamstring,hinder,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="flamehound.html">Flamehound</a></td>
@@ -2465,6 +2795,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="buff,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="scorpion.html">Scorpion</a></td>
@@ -2476,6 +2807,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="poison_skill"><span class="dbadge db-poison_skill">Poison</span></td>
+<td data-label="所属地城" data-dungeon="Ossuary">骨冢<span class="val-en">Ossuary</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="corpse-eater.html">Corpse Eater</a></td>
@@ -2487,6 +2819,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sand-crab.html">Sand Crab</a></td>
@@ -2498,6 +2831,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="grizzly-bear.html">Grizzly Bear</a></td>
@@ -2509,6 +2843,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="polar-bear.html">Polar Bear</a></td>
@@ -2520,6 +2855,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="37.1" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服55（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+37.1%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="muck.html">Muck</a></td>
@@ -2531,6 +2867,7 @@
 <td data-label="攻击速度" data-speed="VerySlow">极慢<span class="val-en">VerySlow</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff,poison_skill"><span class="dbadge db-poison_skill">Poison</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="DarkmireTemple">暗沼神殿<span class="val-en">DarkmireTemple</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="firebat.html">Firebat</a></td>
@@ -2542,6 +2879,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="bleed,fire"><span class="dbadge db-fire">火系</span><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="Inferno">地狱<span class="val-en">Inferno</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="rock-guar.html">Rock Guar</a></td>
@@ -2553,6 +2891,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="MountPetram">佩特拉姆山<span class="val-en">MountPetram</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="primordial-whelp.html">Primordial Whelp</a></td>
@@ -2564,6 +2903,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="monitor-hatchling.html">Monitor Hatchling</a></td>
@@ -2575,6 +2915,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="armor_break,hamstring,hinder"><span class="dbadge db-armor_break">破甲</span><span class="dbadge db-hamstring">断筋</span><span class="dbadge db-hinder">定身</span></td>
+<td data-label="所属地城" data-dungeon="Nusero">努塞罗<span class="val-en">Nusero</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="shallow-water.html">Shallow Water</a></td>
@@ -2586,6 +2927,7 @@
 <td data-label="攻击速度" data-speed="VerySlow">极慢<span class="val-en">VerySlow</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff,cripple"><span class="dbadge db-cripple">残废</span><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Pulma">普尔玛<span class="val-en">Pulma</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="familiar.html">Familiar</a></td>
@@ -2597,6 +2939,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="TheMausoleum">陵墓<span class="val-en">TheMausoleum</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="llama.html">Llama</a></td>
@@ -2608,6 +2951,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="horse.html">Horse</a></td>
@@ -2619,6 +2963,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="black-bear.html">Black Bear</a></td>
@@ -2630,6 +2975,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="brown-bear.html">Brown Bear</a></td>
@@ -2641,6 +2987,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="colossal-frog.html">Colossal Frog</a></td>
@@ -2652,6 +2999,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服50（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cougar.html">Cougar</a></td>
@@ -2663,6 +3011,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服45（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="wolf.html">Wolf</a></td>
@@ -2674,6 +3023,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服45（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-bat.html">Giant Bat</a></td>
@@ -2685,6 +3035,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服40（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="bleed"><span class="dbadge db-bleed">流血</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="guar.html">Guar</a></td>
@@ -2696,6 +3047,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服40（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-frog.html">Giant Frog</a></td>
@@ -2707,6 +3059,7 @@
 <td data-label="攻击速度" data-speed="Slow">慢<span class="val-en">Slow</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服40（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="buff"><span class="dbadge db-buff">增益</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="great-hart.html">Great Hart</a></td>
@@ -2718,6 +3071,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服35（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="eagle.html">Eagle</a></td>
@@ -2729,6 +3083,7 @@
 <td data-label="攻击速度" data-speed="VeryFast">极快<span class="val-en">VeryFast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服35（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="elk.html">Elk</a></td>
@@ -2740,6 +3095,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服35（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bull.html">Bull</a></td>
@@ -2751,6 +3107,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服35（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="walrus.html">Walrus</a></td>
@@ -2762,6 +3119,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服35（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bison.html">Bison</a></td>
@@ -2773,6 +3131,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服35（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="hind.html">Hind</a></td>
@@ -2784,6 +3143,7 @@
 <td data-label="攻击速度" data-speed="Fast">快<span class="val-en">Fast</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服30（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="mongbat.html">Mongbat</a></td>
@@ -2795,6 +3155,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服30（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="giant-rat.html">Giant Rat</a></td>
@@ -2806,6 +3167,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服30（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff="disease"><span class="dbadge db-disease">疾病</span></td>
+<td data-label="所属地城" data-dungeon="NewPlayerDungeon">新手地城<span class="val-en">NewPlayerDungeon</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cow.html">Cow</a></td>
@@ -2817,6 +3179,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服30（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="sheep.html">Sheep</a></td>
@@ -2828,6 +3191,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="goat.html">Goat</a></td>
@@ -2839,6 +3203,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="pig.html">Pig</a></td>
@@ -2850,6 +3215,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="chicken.html">Chicken</a></td>
@@ -2861,6 +3227,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="bird.html">Bird</a></td>
@@ -2872,6 +3239,7 @@
 <td data-label="攻击速度" data-speed="None">—</td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="cat.html">Cat</a></td>
@@ -2883,6 +3251,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
 <tr>
 <td data-label="名称"><a href="dog.html">Dog</a></td>
@@ -2894,6 +3263,7 @@
 <td data-label="攻击速度" data-speed="Medium">中<span class="val-en">Medium</span></td>
 <td data-label="Underdog 加成" data-underdog="40.0" title="按 驯兽/驯兽知识=120 计算：有效技能120 − 最低驯服25（Δ上限70），伤害加成 40%×Δ/70（上限+40%）"><span style="color:#1e8e3e;font-weight:700">+40.0%</span></td>
 <td data-label="特殊技能" data-debuff=""><span class="db-none">—</span></td>
+<td data-label="所属地城" data-dungeon="Wilderness">野外<span class="val-en">Wilderness</span></td>
 </tr>
     </tbody>
   </table>
@@ -2913,12 +3283,17 @@
       var d = (row.children[5].getAttribute('data-dmg') || '0-0').split('-');
       return parseInt(d[1] || d[0] || '0', 10) || 0;  // 取 max
     }
+    if (key === 'dungeon') return (row.children[9].getAttribute('data-dungeon') || '');
     return 0;
   }
 
   function sortRowsBy(key, desc) {
     rows.sort(function(a, b) {
       var va = fieldVal(a, key), vb = fieldVal(b, key);
+      if (typeof va === 'string' || typeof vb === 'string') {
+        var cmp = String(va).localeCompare(String(vb), 'zh-Hans-CN');
+        return desc ? -cmp : cmp;
+      }
       return desc ? vb - va : va - vb;
     });
     var tb = document.getElementById('tbody');
@@ -2929,6 +3304,7 @@
     sortRowsBy(curSort, curDesc);
     document.getElementById('th-taming').textContent = '最低驯服 ' + (curSort==='taming' ? (curDesc?'▼':'▲') : '▼');
     document.getElementById('th-dmg').textContent    = '基础伤害 ' + (curSort==='dmg'    ? (curDesc?'▼':'▲') : '▼');
+    document.getElementById('th-dungeon').textContent = '所属地城 ' + (curSort==='dungeon' ? (curDesc?'▼':'▲') : '▼');
   }
 
   function persist() {
@@ -3031,6 +3407,12 @@
   document.getElementById('th-dmg').addEventListener('click', function() {
     if (curSort === 'dmg') curDesc = !curDesc;
     else { curSort = 'dmg'; curDesc = true; }
+    applySort();
+    persist();
+  });
+  document.getElementById('th-dungeon').addEventListener('click', function() {
+    if (curSort === 'dungeon') curDesc = !curDesc;
+    else { curSort = 'dungeon'; curDesc = true; }
     applySort();
     persist();
   });
